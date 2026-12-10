@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 16:41+0000\n"
-"Last-Translator: Ukn <bbg100bbg@gmail.com>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://weblate.hyperq.be/projects/the-old-guard/"
 "dataevents_sector_og_neutronxml/ru/>\n"
 "Language: ru\n"
@@ -65,8 +65,8 @@ msgid ""
 "data/events_sector_og_neutron.xml$//event[@name=\"GUARD_EXECUTOR_OG_IRON_DESTROY\"]/text"
 msgstr ""
 "Вы победили сторожевой корабль Железного дозора. Что бы ни находилось в их "
-"грузовом отсеке, наверняка оно было уничтожено, но по крайней мере вы можете"
-" собрать некоторые припасы с этого корабля."
+"грузовом отсеке, наверняка оно было уничтожено, но по крайней мере вы можете "
+"собрать некоторые припасы с этого корабля."
 
 #: src-en/data/events_sector_og_neutron.xml:84
 msgid ""
@@ -79,8 +79,8 @@ msgid ""
 msgstr ""
 "Вы победили сторожевой корабль Железного дозора. На борту не осталось "
 "экипажа, способного вам помешать, и теперь вы можете изучить их груз. Вы "
-"находите орудие, которое забираете на свой корабль, и приступаете к разборке"
-" корпуса на лом."
+"находите орудие, которое забираете на свой корабль, и приступаете к разборке "
+"корпуса на лом."
 
 #: src-en/data/events_sector_og_neutron.xml:93
 msgid ""
@@ -92,8 +92,8 @@ msgid ""
 "data/events_sector_og_neutron.xml$//event[@name=\"GUARD_EXECUTOR_OG_IRON_FOLLOWUP\"]/text"
 msgstr ""
 "Уничтожив сторожевой корабль Железного дозора, вы, несомненно, заставили их "
-"выделить дополнительные силы на ваши поиски. Будьте осторожны, исследуя этот"
-" сектор."
+"выделить дополнительные силы на ваши поиски. Будьте осторожны, исследуя этот "
+"сектор."
 
 #: src-en/data/events_sector_og_neutron.xml:107
 msgid ""
@@ -1058,15 +1058,13 @@ msgstr "Принять их капитуляцию."
 msgid ""
 "data/events_sector_og_neutron.xml$//textList[@name=\"TEXT_SURRENDER_OG_MIDNIGHT\"]/text[1]"
 msgstr ""
-"\"Хорошо, ты победил! Вот оборудование с наших складов. Оставь нас в "
-"покое!\""
+"\"Хорошо, ты победил! Вот оборудование с наших складов. Оставь нас в покое!\""
 
 #: src-en/data/events_sector_og_neutron.xml:748
 msgid ""
 "data/events_sector_og_neutron.xml$//textList[@name=\"TEXT_SURRENDER_OG_MIDNIGHT\"]/text[2]"
 msgstr ""
-"Корабль настойчиво пытается выйти с вами на связь. Похоже, они хотят "
-"сдаться."
+"Корабль настойчиво пытается выйти с вами на связь. Похоже, они хотят сдаться."
 
 #: src-en/data/events_sector_og_neutron.xml:749
 msgid ""
@@ -1107,7 +1105,8 @@ msgstr ""
 #: src-en/data/events_sector_og_neutron.xml:755
 msgid ""
 "data/events_sector_og_neutron.xml$//textList[@name=\"TEXT_SURRENDER_OG_MIDNIGHT\"]/text[9]"
-msgstr "\"Вы однозначно превзошли нас. Мы смиренно просим сохранить наши жизни\"."
+msgstr ""
+"\"Вы однозначно превзошли нас. Мы смиренно просим сохранить наши жизни\"."
 
 #: src-en/data/events_sector_og_neutron.xml:756
 msgid ""
@@ -1119,7 +1118,8 @@ msgstr ""
 #: src-en/data/events_sector_og_neutron.xml:757
 msgid ""
 "data/events_sector_og_neutron.xml$//textList[@name=\"TEXT_SURRENDER_OG_MIDNIGHT\"]/text[11]"
-msgstr "\"Возьмите все, что у нас есть, и давайте забудем, что здесь произошло\"."
+msgstr ""
+"\"Возьмите все, что у нас есть, и давайте забудем, что здесь произошло\"."
 
 #: src-en/data/events_sector_og_neutron.xml:761
 msgid ""
@@ -1200,8 +1200,7 @@ msgstr "Избегать корабля."
 msgid ""
 "data/events_sector_og_neutron.xml$//event[@name=\"TRANSPORT_OG_MIDNIGHT_LOOT\"]/choice[2]/event/text"
 msgstr ""
-"Они остаются вне досягаемости вашего оружия и в конце концов уходят в "
-"прыжок."
+"Они остаются вне досягаемости вашего оружия и в конце концов уходят в прыжок."
 
 #: src-en/data/events_sector_og_neutron.xml:839
 msgid ""
@@ -1217,9 +1216,8 @@ msgstr "Ничего не делать."
 msgid ""
 "data/events_sector_og_neutron.xml$//event[@name=\"TRANSPORT_CAPTURE_OG_MIDNIGHT\"]/text"
 msgstr ""
-"Экипаж погиб, оставив вам корабль. Его груз теперь ваш. Как вы и ожидали, на"
-" борту находится особое оборудование, которое вы доставляете на свой "
-"корабль."
+"Экипаж погиб, оставив вам корабль. Его груз теперь ваш. Как вы и ожидали, на "
+"борту находится особое оборудование, которое вы доставляете на свой корабль."
 
 #: src-en/data/events_sector_og_neutron.xml:864
 msgid ""
