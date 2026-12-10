@@ -4,8 +4,8 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 17:18+0000\n"
-"Last-Translator: TrpleA <wndhkswnqls2@naver.com>\n"
+"PO-Revision-Date: 2026-12-11 17:29+0000\n"
+"Last-Translator: Aleev <aleev1414@gmail.com>\n"
 "Language-Team: Korean <https://weblate.hyperq.be/projects/the-old-guard/"
 "datablueprintsxmlappend/ko/>\n"
 "Language: ko\n"
@@ -212,6 +212,7 @@ msgid ""
 msgstr "소형 포탑 제어실"
 
 #: src-en/data/blueprints.xml.append:196
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini\"]/desc"
 msgstr "함선의 포탑에 전력을 공급합니다. 업그레이드 시 포탑의 충전 시간이 감소합니다."
@@ -222,6 +223,7 @@ msgid ""
 msgstr "소형 포탑 제어실"
 
 #: src-en/data/blueprints.xml.append:211
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_2\"]/desc"
 msgstr "함선의 포탑에 전력을 공급합니다. 업그레이드 시 포탑의 충전 시간이 감소합니다."
@@ -232,6 +234,7 @@ msgid ""
 msgstr "소형 포탑 제어실"
 
 #: src-en/data/blueprints.xml.append:226
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_3\"]/desc"
 msgstr "함선의 포탑에 전력을 공급합니다. 업그레이드 시 포탑의 충전 시간이 감소합니다."
@@ -242,6 +245,7 @@ msgid ""
 msgstr "소형 포탑 제어실"
 
 #: src-en/data/blueprints.xml.append:241
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_4\"]/desc"
 msgstr "함선의 포탑에 전력을 공급합니다. 업그레이드 시 포탑의 충전 시간이 감소합니다."
