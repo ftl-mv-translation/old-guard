@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 17:17+0000\n"
-"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
 "projects/the-old-guard/dataevents_sector_og_neutronxml/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -59,7 +59,9 @@ msgstr "（杰瑞）“你好！”"
 #: src-en/data/events_sector_og_neutron.xml:81
 msgid ""
 "data/events_sector_og_neutron.xml$//event[@name=\"GUARD_EXECUTOR_OG_IRON_DESTROY\"]/text"
-msgstr "你已击败铁幕守望的守卫。无论他们的货物中曾有什么，此刻都肯定已被毁，但你至少可以从这艘船上打捞出一些补给品。"
+msgstr ""
+"你已击败铁幕守望的守卫。无论他们的货物中曾有什么，此刻都肯定已被毁，但你至少"
+"可以从这艘船上打捞出一些补给品。"
 
 #: src-en/data/events_sector_og_neutron.xml:84
 msgid ""
@@ -69,7 +71,9 @@ msgstr "继续。"
 #: src-en/data/events_sector_og_neutron.xml:89
 msgid ""
 "data/events_sector_og_neutron.xml$//event[@name=\"GUARD_EXECUTOR_OG_IRON_DEADCREW\"]/text"
-msgstr "你已击败铁幕守望的守卫。由于船上已无船员阻挠，你可以调查他们的货舱。你找到了一件武器带回舰上，随后便开始打捞船体。"
+msgstr ""
+"你已击败铁幕守望的守卫。由于船上已无船员阻挠，你可以调查他们的货舱。你找到了"
+"一件武器带回舰上，随后便开始打捞船体。"
 
 #: src-en/data/events_sector_og_neutron.xml:93
 msgid ""
@@ -79,7 +83,9 @@ msgstr "继续。"
 #: src-en/data/events_sector_og_neutron.xml:105
 msgid ""
 "data/events_sector_og_neutron.xml$//event[@name=\"GUARD_EXECUTOR_OG_IRON_FOLLOWUP\"]/text"
-msgstr "击杀了铁幕守望的守卫，无疑已促使他们派遣援军前来追捕你。在探索该星区时，务必步步为营。"
+msgstr ""
+"击杀了铁幕守望的守卫，无疑已促使他们派遣援军前来追捕你。在探索该星区时，务必"
+"步步为营。"
 
 #: src-en/data/events_sector_og_neutron.xml:107
 msgid ""
@@ -908,7 +914,9 @@ msgstr "舰船爆炸时，一座炮塔被抛射入虚空之中，同时将有价
 #: src-en/data/events_sector_og_neutron.xml:730
 msgid ""
 "data/events_sector_og_neutron.xml$//textList[@name=\"TEXT_DEAD_CREW_OG_MIDNIGHT\"]/text[1]"
-msgstr "\"你的杀戮欲…总有一天会成为你的致命弱点，变元者。你只证明了…联邦相比叛军…好不到哪去…\""
+msgstr ""
+"\"你的杀戮欲…总有一天会成为你的致命弱点，变元者。你只证明了…联邦相比叛军…好不"
+"到哪去…\""
 
 #: src-en/data/events_sector_og_neutron.xml:731
 msgid ""
@@ -945,7 +953,9 @@ msgstr "\"你比我们想象中装备精良多了。我们投降。\""
 #: src-en/data/events_sector_og_neutron.xml:750
 msgid ""
 "data/events_sector_og_neutron.xml$//textList[@name=\"TEXT_SURRENDER_OG_MIDNIGHT\"]/text[4]"
-msgstr "他们向你发了一条消息：\"你的星舰装备真是精良！请拿走这件装备放我们一条生路吧。\""
+msgstr ""
+"他们向你发了一条消息：\"你的星舰装备真是精良！请拿走这件装备放我们一条生路吧"
+"。\""
 
 #: src-en/data/events_sector_og_neutron.xml:751
 msgid ""
@@ -1069,7 +1079,9 @@ msgstr "跳过。"
 #: src-en/data/events_sector_og_neutron.xml:850
 msgid ""
 "data/events_sector_og_neutron.xml$//event[@name=\"TRANSPORT_CAPTURE_OG_MIDNIGHT\"]/text"
-msgstr "船员已全部死亡，整艘船现在归你所有。船上的货物任你拿取。正如你所料，你找到了那份特殊的科技物品，并将其带回了自己的星舰。"
+msgstr ""
+"船员已全部死亡，整艘船现在归你所有。船上的货物任你拿取。正如你所料，你找到了"
+"那份特殊的科技物品，并将其带回了自己的星舰。"
 
 #: src-en/data/events_sector_og_neutron.xml:864
 msgid ""
