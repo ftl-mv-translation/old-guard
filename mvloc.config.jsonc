@@ -112,10 +112,10 @@
     "packaging": {
         "fullOriginal": [
 		    //assets1
-            "https://github.com/ftl-mv-translation/old-guard/raw/old-guard-english/FTL-Old-Guard-v3.3.zip",
+            "https://github.com/ftl-mv-translation/old-guard/raw/old-guard-english/FTL-Old-Guard-v3.5.zip",
 
         ],
         "prefix": "Old-Guard",
-        "version": "3.3"
+        "version": "3.5"
     }
 }
