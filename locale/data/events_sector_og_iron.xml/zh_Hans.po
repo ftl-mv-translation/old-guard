@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 17:17+0000\n"
-"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
 "projects/the-old-guard/dataevents_sector_og_ironxml/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -141,7 +141,9 @@ msgstr "继续。"
 
 #: src-en/data/events_sector_og_iron.xml:114
 msgid "data/events_sector_og_iron.xml$//event[@name=\"GUARD_OG_IRON\"]/text"
-msgstr "你立刻收到守卫舰的'欢迎'。\"你好迎我的朋友！欢迎来到我们的星区。你一定清楚想要进入是要一笔费用的...\""
+msgstr ""
+"你立刻收到守卫舰的'欢迎'。\"你好迎我的朋友！欢迎来到我们的星区。你一定清楚想"
+"要进入是要一笔费用的...\""
 
 #: src-en/data/events_sector_og_iron.xml:116
 msgid ""
@@ -268,7 +270,9 @@ msgstr "继续。"
 #: src-en/data/events_sector_og_iron.xml:204
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"GUARD_OG_IRON_CRIMINAL\"]/choice/event/text"
-msgstr "看来你的犯罪行径惹来了报应。守卫舰的船员们已经听够了你所犯下的罪行，他们不打算让你进入这个星区！"
+msgstr ""
+"看来你的犯罪行径惹来了报应。守卫舰的船员们已经听够了你所犯下的罪行，他们不打"
+"算让你进入这个星区！"
 
 #: src-en/data/events_sector_og_iron.xml:207
 msgid ""
@@ -407,7 +411,9 @@ msgstr "继续。"
 #: src-en/data/events_sector_og_iron.xml:311
 msgid ""
 "data/events_sector_og_iron.xml$//eventList[@name=\"GUARD_OG_IRON_THREATEN\"]/event[2]/text"
-msgstr "\"没有暴力的必要，朋友。只要你关闭武器，我们就会根据你的要求为你提供一些物资补给。\""
+msgstr ""
+"\"没有暴力的必要，朋友。只要你关闭武器，我们就会根据你的要求为你提供一些物资"
+"补给。\""
 
 #: src-en/data/events_sector_og_iron.xml:314
 msgid ""
@@ -596,7 +602,9 @@ msgstr "舰船爆炸时，一座炮塔被抛射入虚空之中，同时将有价
 #: src-en/data/events_sector_og_iron.xml:457
 msgid ""
 "data/events_sector_og_iron.xml$//textList[@name=\"TEXT_DEAD_CREW_OG_IRON\"]/text[1]"
-msgstr "\"你的杀戮欲…总有一天会成为你的致命弱点，变元者。你只证明了…联邦相比叛军…好不到哪去…\""
+msgstr ""
+"\"你的杀戮欲…总有一天会成为你的致命弱点，变元者。你只证明了…联邦相比叛军…好不"
+"到哪去…\""
 
 #: src-en/data/events_sector_og_iron.xml:458
 msgid ""
@@ -635,7 +643,9 @@ msgstr "\"你比我们想象中装备精良多了。我们投降。\""
 #: src-en/data/events_sector_og_iron.xml:477
 msgid ""
 "data/events_sector_og_iron.xml$//textList[@name=\"TEXT_SURRENDER_OG_IRON\"]/text[4]"
-msgstr "他们向你发了一条消息：\"你的星舰装备真是精良！请拿走这件装备放我们一条生路吧。\""
+msgstr ""
+"他们向你发了一条消息：\"你的星舰装备真是精良！请拿走这件装备放我们一条生路吧"
+"。\""
 
 #: src-en/data/events_sector_og_iron.xml:478
 msgid ""
@@ -1906,12 +1916,16 @@ msgstr ""
 #: src-en/data/events_sector_og_iron.xml:1597
 msgid ""
 "data/events_sector_og_iron.xml$//textList[@name=\"TEXT_ENCOUNTER_OG_IRON\"]/text[2]"
-msgstr "抵达该星系后不久，你就被一艘小型战舰叫住。\"真是好运气，我们碰巧遇到了彼此。不针对你个人，但你有一些我们需要的情报！\""
+msgstr ""
+"抵达该星系后不久，你就被一艘小型战舰叫住。\"真是好运气，我们碰巧遇到了彼此。"
+"不针对你个人，但你有一些我们需要的情报！\""
 
 #: src-en/data/events_sector_og_iron.xml:1598
 msgid ""
 "data/events_sector_og_iron.xml$//textList[@name=\"TEXT_ENCOUNTER_OG_IRON\"]/text[3]"
-msgstr "这个信标处的另一艘船给你发来信息。\"等待了几个月的时间，终于有人落入我们的陷阱！\""
+msgstr ""
+"这个信标处的另一艘船给你发来信息。\"等待了几个月的时间，终于有人落入我们的陷"
+"阱！\""
 
 #: src-en/data/events_sector_og_iron.xml:1599
 msgid ""
