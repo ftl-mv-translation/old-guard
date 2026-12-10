@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 16:41+0000\n"
-"Last-Translator: Ukn <bbg100bbg@gmail.com>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://weblate.hyperq.be/projects/the-old-guard/"
 "datatext_miscxmlappend/ru/>\n"
 "Language: ru\n"
@@ -91,8 +91,7 @@ msgstr ""
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"ship_PLAYER_SHIP_OG_DAWN_SPEAR_2_unlock\"]"
 msgstr ""
-"Доберитесь до сектора 8 на корабле типа A, чтобы разблокировать этот "
-"корабль."
+"Доберитесь до сектора 8 на корабле типа A, чтобы разблокировать этот корабль."
 
 #: src-en/data/text_misc.xml.append:22
 msgid ""
@@ -110,8 +109,7 @@ msgstr "Разблокируйте любые 2 корабля класса \"О
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"ship_PLAYER_SHIP_OG_DAWN_BIG_2_unlock\"]"
 msgstr ""
-"Доберитесь до сектора 8 на корабле типа A, чтобы разблокировать этот "
-"корабль."
+"Доберитесь до сектора 8 на корабле типа A, чтобы разблокировать этот корабль."
 
 #: src-en/data/text_misc.xml.append:26
 msgid ""
@@ -131,8 +129,7 @@ msgstr ""
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"ship_PLAYER_SHIP_OG_HUNTER_2_unlock\"]"
 msgstr ""
-"Доберитесь до сектора 8 на корабле типа A, чтобы разблокировать этот "
-"корабль."
+"Доберитесь до сектора 8 на корабле типа A, чтобы разблокировать этот корабль."
 
 #: src-en/data/text_misc.xml.append:30
 msgid ""
@@ -150,8 +147,7 @@ msgstr "Разблокируйте любые 2 корабля класса \"О
 msgid ""
 "data/text_misc.xml.append$//text[@name=\"ship_PLAYER_SHIP_OG_DRIFTER_2_unlock\"]"
 msgstr ""
-"Доберитесь до сектора 8 на корабле типа A, чтобы разблокировать этот "
-"корабль."
+"Доберитесь до сектора 8 на корабле типа A, чтобы разблокировать этот корабль."
 
 #: src-en/data/text_misc.xml.append:34
 msgid ""
