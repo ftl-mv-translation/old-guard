@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 16:41+0000\n"
-"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
 "projects/the-old-guard/datablueprintsxmlappend/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -1047,7 +1047,9 @@ msgstr "火焰离子。"
 #: src-en/data/blueprints.xml.append:1120
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_TURRET_ION_FIRE\"]/desc"
-msgstr "离子炮塔能出色地压制无人机，并可瘫痪系统而不造成船体损伤。此外，此型号还能引燃其命中的系统。"
+msgstr ""
+"离子炮塔能出色地压制无人机，并可瘫痪系统而不造成船体损伤。此外，此型号还能引"
+"燃其命中的系统。"
 
 #: src-en/data/blueprints.xml.append:1139
 msgid ""
@@ -1929,7 +1931,9 @@ msgstr "辐射光点。"
 #: src-en/data/blueprints.xml.append:2790
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_TURRET_LOOT_SLUG_1\"]/desc"
-msgstr "这款强大的改进型光点炮塔能对船员造成巨额伤害并致残，但完全不伤船体，同时还可穿透2层护盾。"
+msgstr ""
+"这款强大的改进型光点炮塔能对船员造成巨额伤害并致残，但完全不伤船体，同时还可"
+"穿透2层护盾。"
 
 #: src-en/data/blueprints.xml.append:2809
 msgid ""
@@ -1978,7 +1982,9 @@ msgstr "重型激光。"
 #: src-en/data/blueprints.xml.append:2855
 msgid ""
 "data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_TURRET_LOOT_FEDERATION_1\"]/desc"
-msgstr "重型激光炮塔由于转速慢但单发伤害高，作为防御炮塔表现不佳，但在攻击敌方舰船时极为出色。"
+msgstr ""
+"重型激光炮塔由于转速慢但单发伤害高，作为防御炮塔表现不佳，但在攻击敌方舰船时"
+"极为出色。"
 
 #: src-en/data/blueprints.xml.append:2875
 msgid ""
