@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 16:41+0000\n"
-"Last-Translator: Aleev <aleev1414@gmail.com>\n"
+"Last-Translator: Ukn <bbg100bbg@gmail.com>\n"
 "Language-Team: Russian <https://weblate.hyperq.be/projects/the-old-guard/"
 "datatext_tooltipsxmlappend/ru/>\n"
 "Language: ru\n"
@@ -20,8 +20,8 @@ msgstr "Совет: турели должны быть оснащены сист
 #: src-en/data/text_tooltips.xml.append:3
 msgid "data/text_tooltips.xml.append$//text[@name=\"tip_og_turret_mini\"]"
 msgstr ""
-"Совет: турели должны быть оснащены системой управления турелями. Микротурели"
-" могут быть установлены как в малые, так и в большие слоты для турелей."
+"Совет: турели должны быть оснащены системой управления турелями. Микротурели "
+"могут быть установлены как в малые, так и в большие слоты для турелей."
 
 #: src-en/data/text_tooltips.xml.append:4
 msgid "data/text_tooltips.xml.append$//text[@name=\"tip_og_turret_base\"]"
@@ -151,8 +151,7 @@ msgstr "Управление турелью: питает вражескую т�
 #: src-en/data/text_tooltips.xml.append:28
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_og_equaliser\"]"
 msgstr ""
-"Системный эквалайзер: выравнивает урон, наносимый выбранным системам "
-"корабля."
+"Системный эквалайзер: выравнивает урон, наносимый выбранным системам корабля."
 
 #: src-en/data/text_tooltips.xml.append:29
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_og_equaliser_enemy\"]"
@@ -282,7 +281,9 @@ msgstr ""
 
 #: src-en/data/text_tooltips.xml.append:60
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_ammo\"]"
-msgstr "\\nПотребление боеголовок: %g"
+msgstr ""
+"\\n"
+"Потребление боеголовок: %g"
 
 #: src-en/data/text_tooltips.xml.append:61
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_chain\"]"
@@ -319,7 +320,9 @@ msgstr ""
 #: src-en/data/text_tooltips.xml.append:66
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_autofire\"]"
-msgstr "\\nКоличество выстрелов в очереди: Атака:%s/Защита:%s"
+msgstr ""
+"\\n"
+"Количество выстрелов в очереди: Атака:%s/Защита:%s"
 
 #: src-en/data/text_tooltips.xml.append:67
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_target\"]"
@@ -343,7 +346,9 @@ msgstr ""
 #: src-en/data/text_tooltips.xml.append:71
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_persDamage\"]"
-msgstr "\\nУрон экипажу: %d"
+msgstr ""
+"\\n"
+"Урон экипажу: %d"
 
 #: src-en/data/text_tooltips.xml.append:72
 msgid ""
@@ -402,12 +407,16 @@ msgstr ""
 #: src-en/data/text_tooltips.xml.append:82
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_neutron_damage\"]"
-msgstr "\\nУрон луча: %g в сек."
+msgstr ""
+"\\n"
+"Урон луча: %g в сек."
 
 #: src-en/data/text_tooltips.xml.append:83
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_neutron_duration\"]"
-msgstr "\\nДлительность луча: %.1f сек."
+msgstr ""
+"\\n"
+"Длительность луча: %.1f сек."
 
 #: src-en/data/text_tooltips.xml.append:85
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_price\"]"
@@ -600,18 +609,23 @@ msgstr "(в настоящее время это клавиша \\\"%s\\\")"
 #: src-en/data/text_tooltips.xml.append:133
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_ach_valid\"]"
 msgstr ""
-"\\nДостижение Перебежчик: Прохождение признано действительным\\nТекущий "
-"экипаж корабля: Действителен"
+"\\n"
+"Достижение Перебежчик: Прохождение признано действительным\\n"
+"Текущий экипаж корабля: Действителен"
 
 #: src-en/data/text_tooltips.xml.append:134
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_ach_crew\"]"
 msgstr ""
-"\\nДостижение Перебежчик: прохождение признано действительным\\nТекущий "
-"экипаж корабля: Недействителен\\nНедействительный экипаж:"
+"\\n"
+"Достижение Перебежчик: прохождение признано действительным\\n"
+"Текущий экипаж корабля: Недействителен\\n"
+"Недействительный экипаж:"
 
 #: src-en/data/text_tooltips.xml.append:135
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_ach_invalid\"]"
-msgstr "\\nДостижение Перебежчик: Неудачный забег"
+msgstr ""
+"\\n"
+"Достижение Перебежчик: Неудачный забег"
 
 #: src-en/data/text_tooltips.xml.append:137
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_clone_cannon\"]"
@@ -626,9 +640,11 @@ msgstr "Дрон-взломщик"
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_midnight_hacking_text\"]"
 msgstr ""
-"Дрон-взломщик\\nУдаляется при прыжке или при полном повреждении "
-"системы.\\n\\nТекущее время: %.1f сек.\\nВремя перехарядки: %d "
-"сек.\\nПродолжительность взлома: %d сек."
+"Дрон-взломщик\\n"
+"Удаляется при прыжке или при полном повреждении системы.\\n\\n"
+"Текущее время: %.1f сек.\\n"
+"Время перехарядки: %d сек.\\n"
+"Продолжительность взлома: %d сек."
 
 #: src-en/data/text_tooltips.xml.append:141
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_rep_iron\"]"
@@ -697,8 +713,8 @@ msgstr "Вы жаждете новых турелей - а турели жажд
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_dd_falseradiance\"]"
 msgstr ""
-"И вот, на восьмой день... ваши враги воскликнули страстным голосом, умоляя о"
-" спасении. Но оно так и не наступило."
+"И вот, на восьмой день... ваши враги воскликнули страстным голосом, умоляя о "
+"спасении. Но оно так и не наступило."
 
 #: src-en/data/text_tooltips.xml.append:157
 msgid ""
