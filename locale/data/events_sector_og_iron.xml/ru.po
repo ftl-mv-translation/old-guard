@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 16:41+0000\n"
-"Last-Translator: Ukn <bbg100bbg@gmail.com>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Russian <https://weblate.hyperq.be/projects/the-old-guard/"
 "dataevents_sector_og_ironxml/ru/>\n"
 "Language: ru\n"
@@ -151,8 +151,8 @@ msgstr "Продолжить..."
 #: src-en/data/events_sector_og_iron.xml:114
 msgid "data/events_sector_og_iron.xml$//event[@name=\"GUARD_OG_IRON\"]/text"
 msgstr ""
-"Вас сразу же \"приветствует\" сторожевой корабль. \"Приветствую вас, друзья!"
-" Добро пожаловать в наш сектор. Я уверен, вы знаете, что вход платный...\""
+"Вас сразу же \"приветствует\" сторожевой корабль. \"Приветствую вас, друзья! "
+"Добро пожаловать в наш сектор. Я уверен, вы знаете, что вход платный...\""
 
 #: src-en/data/events_sector_og_iron.xml:116
 msgid ""
@@ -211,8 +211,8 @@ msgstr ""
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"GUARD_OG_IRON\"]/choice[@req=\"BLUELIST_WEAPONS_MIND_AFFECT\"]/text"
 msgstr ""
-"(Воздействующее на разум оружие) Вызвать хаос в рядах стражи и проскользнуть"
-" мимо."
+"(Воздействующее на разум оружие) Вызвать хаос в рядах стражи и проскользнуть "
+"мимо."
 
 #: src-en/data/events_sector_og_iron.xml:158
 msgid ""
@@ -497,7 +497,10 @@ msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"REPUTATION_DECREASE_DOUBLE_OG_IRON\"]/text"
 msgstr ""
 "[РЕПУТАЦИЯ ПОНИЖЕНА 2Х - ЖЕЛЕЗНЫЙ ДОЗОР]\n"
-"\tВаши действия здесь, оправданные или нет, не лучшим образом отразятся в глазах Железного дозора и его граждан. Продолжая совершать подобные действия, вы можете начать замечать негативную реакцию со стороны Железного дозора и его союзников.\n"
+"\tВаши действия здесь, оправданные или нет, не лучшим образом отразятся в "
+"глазах Железного дозора и его граждан. Продолжая совершать подобные "
+"действия, вы можете начать замечать негативную реакцию со стороны Железного "
+"дозора и его союзников.\n"
 "\tЗа ваши особо вопиющие действия ваша репутация была уменьшена в два раза."
 
 #: src-en/data/events_sector_og_iron.xml:352
@@ -680,15 +683,13 @@ msgstr "Принять их капитуляцию."
 msgid ""
 "data/events_sector_og_iron.xml$//textList[@name=\"TEXT_SURRENDER_OG_IRON\"]/text[1]"
 msgstr ""
-"\"Хорошо, ты победил! Вот оборудование с наших складов. Оставь нас в "
-"покое!\""
+"\"Хорошо, ты победил! Вот оборудование с наших складов. Оставь нас в покое!\""
 
 #: src-en/data/events_sector_og_iron.xml:475
 msgid ""
 "data/events_sector_og_iron.xml$//textList[@name=\"TEXT_SURRENDER_OG_IRON\"]/text[2]"
 msgstr ""
-"Корабль настойчиво пытается выйти с вами на связь. Похоже, они хотят "
-"сдаться."
+"Корабль настойчиво пытается выйти с вами на связь. Похоже, они хотят сдаться."
 
 #: src-en/data/events_sector_og_iron.xml:476
 msgid ""
@@ -729,7 +730,8 @@ msgstr ""
 #: src-en/data/events_sector_og_iron.xml:482
 msgid ""
 "data/events_sector_og_iron.xml$//textList[@name=\"TEXT_SURRENDER_OG_IRON\"]/text[9]"
-msgstr "\"Вы однозначно превзошли нас. Мы смиренно просим сохранить наши жизни\"."
+msgstr ""
+"\"Вы однозначно превзошли нас. Мы смиренно просим сохранить наши жизни\"."
 
 #: src-en/data/events_sector_og_iron.xml:483
 msgid ""
@@ -741,7 +743,8 @@ msgstr ""
 #: src-en/data/events_sector_og_iron.xml:484
 msgid ""
 "data/events_sector_og_iron.xml$//textList[@name=\"TEXT_SURRENDER_OG_IRON\"]/text[11]"
-msgstr "\"Возьмите все, что у нас есть, и давайте забудем, что здесь произошло\"."
+msgstr ""
+"\"Возьмите все, что у нас есть, и давайте забудем, что здесь произошло\"."
 
 #: src-en/data/events_sector_og_iron.xml:488
 msgid "data/events_sector_og_iron.xml$//event[@name=\"ESCAPE_OG_IRON\"]/text"
@@ -1089,8 +1092,8 @@ msgstr "Не вмешиваться."
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"OG_IRON_CIVILIAN_PIRATE\"]/choice[2]/event/text"
 msgstr ""
-"Бой выводит их из зоны непосредственного сканирования. Через некоторое время"
-" сигналы бедствия прекращаются."
+"Бой выводит их из зоны непосредственного сканирования. Через некоторое время "
+"сигналы бедствия прекращаются."
 
 #: src-en/data/events_sector_og_iron.xml:844
 msgid ""
@@ -1136,8 +1139,8 @@ msgstr "Не вмешиваться."
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"OG_IRON_CIVILIAN_PIRATE_PULSAR\"]/choice[2]/event/text"
 msgstr ""
-"Бой выводит их из зоны непосредственного сканирования. Через некоторое время"
-" сигналы бедствия прекращаются."
+"Бой выводит их из зоны непосредственного сканирования. Через некоторое время "
+"сигналы бедствия прекращаются."
 
 #: src-en/data/events_sector_og_iron.xml:876
 msgid ""
@@ -1216,8 +1219,8 @@ msgstr "Не вмешиваться."
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"OG_IRON_DAWN_SETUP\"]/choice[2]/event/text"
 msgstr ""
-"Бой выводит их из зоны непосредственного сканирования. Через некоторое время"
-" сигналы бедствия прекращаются."
+"Бой выводит их из зоны непосредственного сканирования. Через некоторое время "
+"сигналы бедствия прекращаются."
 
 #: src-en/data/events_sector_og_iron.xml:928
 msgid ""
@@ -1469,8 +1472,8 @@ msgstr "Не вмешиваться."
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"OG_IRON_DISTRESS_WATCH\"]/choice[2]/event/text"
 msgstr ""
-"Бой выводит их из зоны непосредственного сканирования. Через некоторое время"
-" сигналы бедствия прекращаются."
+"Бой выводит их из зоны непосредственного сканирования. Через некоторое время "
+"сигналы бедствия прекращаются."
 
 #: src-en/data/events_sector_og_iron.xml:1130
 msgid ""
