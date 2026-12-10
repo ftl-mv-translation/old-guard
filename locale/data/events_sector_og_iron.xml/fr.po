@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 17:17+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Last-Translator: kronen68 <obrice@hotmail.fr>\n"
 "Language-Team: French <https://weblate.hyperq.be/projects/the-old-guard/"
 "dataevents_sector_og_ironxml/fr/>\n"
 "Language: fr\n"
@@ -665,8 +665,7 @@ msgstr ""
 #: src-en/data/events_sector_og_iron.xml:572
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"STOREEVENT_OG_IRON_TURRETS_STATION\"]/choice[1]/event/text"
-msgstr ""
-"Vous chargez la tourelle avant de vous diriger vers le reste du marché."
+msgstr "Vous chargez la tourelle avant de vous diriger vers le reste du marché."
 
 #: src-en/data/events_sector_og_iron.xml:578
 msgid ""
@@ -681,8 +680,7 @@ msgstr ""
 #: src-en/data/events_sector_og_iron.xml:586
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"STOREEVENT_OG_IRON_TURRETS_STATION\"]/choice[@req=\"mind\"]/event/text"
-msgstr ""
-"Vous chargez la tourelle avant de vous diriger vers le reste du marché."
+msgstr "Vous chargez la tourelle avant de vous diriger vers le reste du marché."
 
 #: src-en/data/events_sector_og_iron.xml:592
 msgid ""
@@ -697,8 +695,7 @@ msgstr ""
 #: src-en/data/events_sector_og_iron.xml:600
 msgid ""
 "data/events_sector_og_iron.xml$//event[@name=\"STOREEVENT_OG_IRON_TURRETS_STATION\"]/choice[@req=\"LIST_CREW_OG_IRON\"]/event/text"
-msgstr ""
-"Vous chargez la tourelle avant de vous diriger vers le reste du marché."
+msgstr "Vous chargez la tourelle avant de vous diriger vers le reste du marché."
 
 #: src-en/data/events_sector_og_iron.xml:606
 msgid ""
