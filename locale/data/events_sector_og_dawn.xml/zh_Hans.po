@@ -5,7 +5,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "PO-Revision-Date: 2026-12-10 16:41+0000\n"
-"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
 "projects/the-old-guard/dataevents_sector_og_dawnxml/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -461,7 +461,9 @@ msgstr "舰船爆炸时，一座炮塔被抛射入虚空之中，同时将有价
 #: src-en/data/events_sector_og_dawn.xml:359
 msgid ""
 "data/events_sector_og_dawn.xml$//textList[@name=\"TEXT_DEAD_CREW_OG_DAWN\"]/text[1]"
-msgstr "\"你的杀戮欲…总有一天会成为你的致命弱点，变元者。你只证明了…联邦相比叛军…好不到哪去…\""
+msgstr ""
+"\"你的杀戮欲…总有一天会成为你的致命弱点，变元者。你只证明了…联邦相比叛军…好不"
+"到哪去…\""
 
 #: src-en/data/events_sector_og_dawn.xml:360
 msgid ""
@@ -881,7 +883,9 @@ msgstr "要求用补给交换他们的一名士兵。"
 msgid ""
 "data/events_sector_og_dawn.xml$//event[@name=\"OG_DAWN_SUPPLIES_NEEDED\"]/choice[@req=\"rep_og_dawn\""
 " and @lvl=\"1\"]/event/choice[1]/event/text"
-msgstr "你与运输船对接并交付了补给。你的新船员迎接了你：“说实话，我一直想在真正的战舰上工作。运输船虽然安全，但待在那儿实在太无聊了。”"
+msgstr ""
+"你与运输船对接并交付了补给。你的新船员迎接了你：“说实话，我一直想在真正的战舰"
+"上工作。运输船虽然安全，但待在那儿实在太无聊了。”"
 
 #: src-en/data/events_sector_og_dawn.xml:709
 msgid ""
@@ -2329,12 +2333,16 @@ msgstr ""
 #: src-en/data/events_sector_og_dawn.xml:1721
 msgid ""
 "data/events_sector_og_dawn.xml$//textList[@name=\"TEXT_ENCOUNTER_OG_DAWN\"]/text[2]"
-msgstr "抵达该星系后不久，你就被一艘小型战舰叫住。\"真是好运气，我们碰巧遇到了彼此。不针对你个人，但你有一些我们需要的情报！\""
+msgstr ""
+"抵达该星系后不久，你就被一艘小型战舰叫住。\"真是好运气，我们碰巧遇到了彼此。"
+"不针对你个人，但你有一些我们需要的情报！\""
 
 #: src-en/data/events_sector_og_dawn.xml:1722
 msgid ""
 "data/events_sector_og_dawn.xml$//textList[@name=\"TEXT_ENCOUNTER_OG_DAWN\"]/text[3]"
-msgstr "这个信标处的另一艘船给你发来信息。\"等待了几个月的时间，终于有人落入我们的陷阱！\""
+msgstr ""
+"这个信标处的另一艘船给你发来信息。\"等待了几个月的时间，终于有人落入我们的陷"
+"阱！\""
 
 #: src-en/data/events_sector_og_dawn.xml:1723
 msgid ""
