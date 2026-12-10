@@ -4,7 +4,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 17:16+0000\n"
+"PO-Revision-Date: 2026-12-11 17:28+0000\n"
 "Last-Translator: Aleev <aleev1414@gmail.com>\n"
 "Language-Team: Russian <https://weblate.hyperq.be/projects/the-old-guard/"
 "datablueprintsxmlappend/ru/>\n"
@@ -218,6 +218,7 @@ msgid ""
 msgstr "Управлен. микротурелью"
 
 #: src-en/data/blueprints.xml.append:196
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini\"]/desc"
 msgstr ""
@@ -229,6 +230,7 @@ msgid ""
 msgstr "Управлен. микротурелью"
 
 #: src-en/data/blueprints.xml.append:211
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_2\"]/desc"
 msgstr ""
@@ -240,6 +242,7 @@ msgid ""
 msgstr "Управлен. микротурелью"
 
 #: src-en/data/blueprints.xml.append:226
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_3\"]/desc"
 msgstr ""
@@ -251,6 +254,7 @@ msgid ""
 msgstr "Управлен. микротурелью"
 
 #: src-en/data/blueprints.xml.append:241
+#, fuzzy
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_4\"]/desc"
 msgstr ""
