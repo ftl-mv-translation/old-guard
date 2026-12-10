@@ -280,12 +280,12 @@ msgid ""
 "Weber\"]/@name"
 msgstr "Horus Weber"
 
-#: src-en/data/hyperspace.xml.append:1452
+#: src-en/data/hyperspace.xml.append:1465
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"human_og_dawn\"]/powerEffect/buttonText"
 msgstr "CLOAK"
 
-#: src-en/data/hyperspace.xml.append:1453
+#: src-en/data/hyperspace.xml.append:1466
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"human_og_dawn\"]/powerEffect/tooltip"
 msgstr ""
@@ -300,12 +300,12 @@ msgstr ""
 "\t\t\t\t\t-Repairing, 0.75x\n"
 "\t\t\t\t\t-Moving, 0.25x"
 
-#: src-en/data/hyperspace.xml.append:1555
+#: src-en/data/hyperspace.xml.append:1568
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"og_midnight_main_power\"]/buttonText"
 msgstr "HACK"
 
-#: src-en/data/hyperspace.xml.append:1556
+#: src-en/data/hyperspace.xml.append:1569
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"og_midnight_main_power\"]/tooltip"
 msgstr ""
@@ -316,23 +316,23 @@ msgstr ""
 "\t\t\t\tHack lasts 10 seconds.\n"
 "\t\t\t\tDrone Hack cooldown takes 20 seconds."
 
-#: src-en/data/hyperspace.xml.append:1621
+#: src-en/data/hyperspace.xml.append:1634
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"OG_SILAS_DRONE\"]/buttonText"
 msgstr "DRONE"
 
-#: src-en/data/hyperspace.xml.append:1622
+#: src-en/data/hyperspace.xml.append:1635
 msgid "data/hyperspace.xml.append$//powerEffect[@name=\"OG_SILAS_DRONE\"]/tooltip"
 msgstr ""
 "[COOLDOWN:10s  DURATION:10s]\n"
 "\t\t\t\tDeploys a defence drone capable of targeting all types of projectiles and drones, will destroy projectiles but only stun drones."
 
-#: src-en/data/hyperspace.xml.append:1680
+#: src-en/data/hyperspace.xml.append:1693
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"unique_og_iron_diplomat\"]/powerEffect/buttonText"
 msgstr "PANIC"
 
-#: src-en/data/hyperspace.xml.append:1681
+#: src-en/data/hyperspace.xml.append:1694
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"unique_og_iron_diplomat\"]/powerEffect/tooltip"
 msgstr ""
@@ -340,222 +340,222 @@ msgstr ""
 "\t\t\t\tBecomes controllable, able to fight, repair and man at normal rates.\n"
 "\t\t\t\tActivates when below 25 health."
 
-#: src-en/data/hyperspace.xml.append:1791
+#: src-en/data/hyperspace.xml.append:1804
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[6]/mod-"
 "append:page/section[1]/@text"
 msgstr "The Old Guard"
 
-#: src-en/data/hyperspace.xml.append:1793
+#: src-en/data/hyperspace.xml.append:1806
 msgid "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON\"]/name"
 msgstr "Iron Watch"
 
-#: src-en/data/hyperspace.xml.append:1802
+#: src-en/data/hyperspace.xml.append:1815
 msgid "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_DAWN\"]/name"
 msgstr "New Dawn"
 
-#: src-en/data/hyperspace.xml.append:1811
+#: src-en/data/hyperspace.xml.append:1824
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON_NEUTRON\"]/name"
 msgstr "Exclusion Zone"
 
-#: src-en/data/hyperspace.xml.append:1820
+#: src-en/data/hyperspace.xml.append:1833
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON_NEUTRON_IRRADIATED\"]/name"
 msgstr "Irradiated"
 
-#: src-en/data/hyperspace.xml.append:1829
+#: src-en/data/hyperspace.xml.append:1842
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[6]/mod-"
 "append:page/section[2]/@text"
 msgstr "The Old Guard"
 
-#: src-en/data/hyperspace.xml.append:1831
+#: src-en/data/hyperspace.xml.append:1844
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/name"
 msgstr "New Dawn Transport"
 
-#: src-en/data/hyperspace.xml.append:1832
+#: src-en/data/hyperspace.xml.append:1845
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/secretDescription"
 msgstr "Obtain the loot from the New Dawn loot transport."
 
-#: src-en/data/hyperspace.xml.append:1833
+#: src-en/data/hyperspace.xml.append:1846
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/description"
 msgstr "Obtain the Pierce Laser I from the New Dawn loot transport."
 
-#: src-en/data/hyperspace.xml.append:1835
+#: src-en/data/hyperspace.xml.append:1848
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/header"
 msgstr "Loot Acquired"
 
-#: src-en/data/hyperspace.xml.append:1839
+#: src-en/data/hyperspace.xml.append:1852
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/name"
 msgstr "Midnight Sun Transport"
 
-#: src-en/data/hyperspace.xml.append:1840
+#: src-en/data/hyperspace.xml.append:1853
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/secretDescription"
 msgstr "Obtain the loot from the Midnight Sun loot transport."
 
-#: src-en/data/hyperspace.xml.append:1841
+#: src-en/data/hyperspace.xml.append:1854
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/description"
 msgstr "Obtain the Triplet Laser II from the Midnight Sun loot transport."
 
-#: src-en/data/hyperspace.xml.append:1843
+#: src-en/data/hyperspace.xml.append:1856
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/header"
 msgstr "Loot Acquired"
 
-#: src-en/data/hyperspace.xml.append:1847
+#: src-en/data/hyperspace.xml.append:1860
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/name"
 msgstr "Kleptocracy Battlecruiser"
 
-#: src-en/data/hyperspace.xml.append:1848
+#: src-en/data/hyperspace.xml.append:1861
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/secretDescription"
 msgstr "Obtain the loot turret from the Kleptocracy Battlecruiser."
 
-#: src-en/data/hyperspace.xml.append:1849
+#: src-en/data/hyperspace.xml.append:1862
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/description"
 msgstr ""
 "Obtain the Irradiation Pinpoint Turret from the Kleptocracy Battlecruiser."
 
-#: src-en/data/hyperspace.xml.append:1851
+#: src-en/data/hyperspace.xml.append:1864
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/header"
 msgstr "Turret Acquired"
 
-#: src-en/data/hyperspace.xml.append:1855
+#: src-en/data/hyperspace.xml.append:1868
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/name"
 msgstr "Guild Battlecruiser"
 
-#: src-en/data/hyperspace.xml.append:1856
+#: src-en/data/hyperspace.xml.append:1869
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/secretDescription"
 msgstr "Obtain the loot turret from the Guild Battlecruiser."
 
-#: src-en/data/hyperspace.xml.append:1857
+#: src-en/data/hyperspace.xml.append:1870
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/description"
 msgstr "Obtain the Irradiation Laser Turret from the Guild Battlecruiser."
 
-#: src-en/data/hyperspace.xml.append:1859
+#: src-en/data/hyperspace.xml.append:1872
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/header"
 msgstr "Turret Acquired"
 
-#: src-en/data/hyperspace.xml.append:1863
+#: src-en/data/hyperspace.xml.append:1876
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/name"
 msgstr "Imperial Battlecruiser"
 
-#: src-en/data/hyperspace.xml.append:1864
+#: src-en/data/hyperspace.xml.append:1877
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/secretDescription"
 msgstr "Obtain the loot turret from the Imperial Battlecruiser."
 
-#: src-en/data/hyperspace.xml.append:1865
+#: src-en/data/hyperspace.xml.append:1878
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/description"
 msgstr "Obtain the Shard Launcher Turret from the Imperial Battlecruiser."
 
-#: src-en/data/hyperspace.xml.append:1867
+#: src-en/data/hyperspace.xml.append:1880
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/header"
 msgstr "Turret Acquired"
 
-#: src-en/data/hyperspace.xml.append:1879
+#: src-en/data/hyperspace.xml.append:1892
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/name"
 msgstr "Turret Support"
 
-#: src-en/data/hyperspace.xml.append:1880
+#: src-en/data/hyperspace.xml.append:1893
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/description"
 msgstr "Defeat the Raider Class C Renegade and get the Light Charger Turret."
 
-#: src-en/data/hyperspace.xml.append:1882
+#: src-en/data/hyperspace.xml.append:1895
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/header"
 msgstr "Renegade Defeated"
 
-#: src-en/data/hyperspace.xml.append:1896
+#: src-en/data/hyperspace.xml.append:1909
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[7]/mod:findLike/mod-"
 "append:category/customTitle"
 msgstr "TURRET SYSTEMS"
 
-#: src-en/data/hyperspace.xml.append:1938
+#: src-en/data/hyperspace.xml.append:1951
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[1]/customTitle"
 msgstr "WEAPONS OF THE DAY [33% OFF]"
 
-#: src-en/data/hyperspace.xml.append:1958
+#: src-en/data/hyperspace.xml.append:1971
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[2]/customTitle"
 msgstr "DRONES OF THE DAY [33% OFF]"
 
-#: src-en/data/hyperspace.xml.append:1978
+#: src-en/data/hyperspace.xml.append:1991
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[3]/customTitle"
 msgstr "AUGMENTS OF THE DAY [33% OFF]"
 
-#: src-en/data/hyperspace.xml.append:1998
+#: src-en/data/hyperspace.xml.append:2011
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[4]/customTitle"
 msgstr "TURRETS"
 
-#: src-en/data/hyperspace.xml.append:2031
+#: src-en/data/hyperspace.xml.append:2044
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[8]/customTitle"
 msgstr "DECKHANDS"
 
-#: src-en/data/hyperspace.xml.append:2039
+#: src-en/data/hyperspace.xml.append:2052
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[9]/customTitle"
 msgstr "ESSENTIAL SYSTEMS"
 
-#: src-en/data/hyperspace.xml.append:2057
+#: src-en/data/hyperspace.xml.append:2070
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[10]/customTitle"
 msgstr "AUXILIARY SYSTEMS"
 
-#: src-en/data/hyperspace.xml.append:2070
+#: src-en/data/hyperspace.xml.append:2083
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[11]/customTitle"
 msgstr "TURRET SYSTEMS"
 
-#: src-en/data/hyperspace.xml.append:2108
+#: src-en/data/hyperspace.xml.append:2121
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[1]/customTitle"
 msgstr "TURRETS"
 
-#: src-en/data/hyperspace.xml.append:2141
+#: src-en/data/hyperspace.xml.append:2154
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[5]/customTitle"
 msgstr "DECKHANDS"
 
-#: src-en/data/hyperspace.xml.append:2149
+#: src-en/data/hyperspace.xml.append:2162
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[6]/customTitle"
 msgstr "TURRET SYSTEMS"
 
-#: src-en/data/hyperspace.xml.append:2172
+#: src-en/data/hyperspace.xml.append:2185
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[3]/category[1]/customTitle"

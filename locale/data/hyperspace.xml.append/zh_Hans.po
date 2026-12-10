@@ -4,13 +4,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 16:40+0000\n"
-"Last-Translator: 土豆老年人 <2685455659@qq.com>\n"
-"Language-Team: Chinese (Simplified Han script) <https://weblate.hyperq.be/"
-"projects/the-old-guard/datahyperspace-xml-append/zh_Hans/>\n"
-"Language: zh_Hans\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/hyperspace.xml.append:151
 msgid ""
@@ -26,8 +19,7 @@ msgid ""
 "append:shipIcon[2]/tooltip"
 msgstr ""
 "同步辐射屏障：\n"
-"此敌人免疫离子伤害和辐射。这些伤害会被转化为系统伤害，由引擎系统吸收。此敌人"
-"拥有更高的引擎等级上限，但会损失10%闪避率。"
+"此敌人免疫离子伤害和辐射。这些伤害会被转化为系统伤害，由引擎系统吸收。此敌人拥有更高的引擎等级上限，但会损失10%闪避率。"
 
 #: src-en/data/hyperspace.xml.append:161
 msgid ""
@@ -59,8 +51,7 @@ msgid ""
 "append:shipIcon[6]/tooltip"
 msgstr ""
 "新黎明炮塔：\n"
-"该敌人装备了新黎明炮塔。被其击中的房间会暂时进入易伤状态，并且受到攻击时会额"
-"外承受+1点系统伤害。然而，这些炮塔也会使其自身对应的舰船系统进入易伤状态。"
+"该敌人装备了新黎明炮塔。被其击中的房间会暂时进入易伤状态，并且受到攻击时会额外承受+1点系统伤害。然而，这些炮塔也会使其自身对应的舰船系统进入易伤状态。"
 
 #: src-en/data/hyperspace.xml.append:181
 msgid ""
@@ -98,9 +89,7 @@ msgstr "重任在肩"
 #: src-en/data/hyperspace.xml.append:243
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"SHIP_ACH_OG_RAIDER_3\"]/description"
-msgstr ""
-"驾驶一艘掠夺者级舰船，在不购买或升级任何武器或无人机系统的情况下，抵达第8星区"
-"。"
+msgstr "驾驶一艘掠夺者级舰船，在不购买或升级任何武器或无人机系统的情况下，抵达第8星区。"
 
 #: src-en/data/hyperspace.xml.append:284
 msgid ""
@@ -120,9 +109,7 @@ msgstr "完美执行"
 #: src-en/data/hyperspace.xml.append:291
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"SHIP_ACH_OG_EXECUTOR_2\"]/description"
-msgstr ""
-"驾驶执行者级舰船：在不使用护盾或隐身的情况下，赢得一场战斗且不承受任何船体伤"
-"害。"
+msgstr "驾驶执行者级舰船：在不使用护盾或隐身的情况下，赢得一场战斗且不承受任何船体伤害。"
 
 #: src-en/data/hyperspace.xml.append:296
 msgid ""
@@ -132,9 +119,7 @@ msgstr "行政命令"
 #: src-en/data/hyperspace.xml.append:297
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"SHIP_ACH_OG_EXECUTOR_3\"]/description"
-msgstr ""
-"驾驶执行者级舰船，仅使用炮塔、护盾、引擎、氧气、隐身、医疗系统和子系统，抵达"
-"第8星区。"
+msgstr "驾驶执行者级舰船，仅使用炮塔、护盾、引擎、氧气、隐身、医疗系统和子系统，抵达第8星区。"
 
 #: src-en/data/hyperspace.xml.append:487
 msgid ""
@@ -154,9 +139,7 @@ msgstr "叛军效忠"
 #: src-en/data/hyperspace.xml.append:494
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"SHIP_ACH_OG_DAWN_SPEAR_2\"]/description"
-msgstr ""
-"驾驶一艘先锋级舰船，在舰上仅有一名非人类船员的情况下，不得以其状态跳跃至任何"
-"新信标，并最终抵达第8星区。"
+msgstr "驾驶一艘先锋级舰船，在舰上仅有一名非人类船员的情况下，不得以其状态跳跃至任何新信标，并最终抵达第8星区。"
 
 #: src-en/data/hyperspace.xml.append:499
 msgid ""
@@ -216,9 +199,7 @@ msgstr "绝缘"
 #: src-en/data/hyperspace.xml.append:609
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"SHIP_ACH_OG_HUNTER_2\"]/description"
-msgstr ""
-"驾驶猎手级舰船：在整个星区中，避免护盾、引擎、炮塔、武器或无人机承受任何离子"
-"伤害。"
+msgstr "驾驶猎手级舰船：在整个星区中，避免护盾、引擎、炮塔、武器或无人机承受任何离子伤害。"
 
 #: src-en/data/hyperspace.xml.append:614
 msgid ""
@@ -270,12 +251,12 @@ msgid ""
 "Weber\"]/@name"
 msgstr "荷鲁斯·韦伯"
 
-#: src-en/data/hyperspace.xml.append:1452
+#: src-en/data/hyperspace.xml.append:1465
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"human_og_dawn\"]/powerEffect/buttonText"
 msgstr "隐形"
 
-#: src-en/data/hyperspace.xml.append:1453
+#: src-en/data/hyperspace.xml.append:1466
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"human_og_dawn\"]/powerEffect/tooltip"
 msgstr ""
@@ -290,41 +271,39 @@ msgstr ""
 "\t\t\t\t\t-维修，0.75倍速率\n"
 "\t\t\t\t\t-移动，0.25倍速率"
 
-#: src-en/data/hyperspace.xml.append:1555
+#: src-en/data/hyperspace.xml.append:1568
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"og_midnight_main_power\"]/buttonText"
 msgstr "黑客"
 
-#: src-en/data/hyperspace.xml.append:1556
+#: src-en/data/hyperspace.xml.append:1569
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"og_midnight_main_power\"]/tooltip"
 msgstr ""
 "[冷却：无]\n"
-"在当前房间部署一个几乎不可摧毁的黑客装置，该装置将在战斗剩余时间内反复黑客当"
-"前房间。\n"
+"在当前房间部署一个几乎不可摧毁的黑客装置，该装置将在战斗剩余时间内反复黑客当前房间。\n"
 "使用时若可能，将特工传送回其母舰。\n"
 "无法以武器、无人机或护盾为目标。\n"
 "黑客持续10秒。\n"
 "无人机黑客冷却时间为20秒。"
 
-#: src-en/data/hyperspace.xml.append:1621
+#: src-en/data/hyperspace.xml.append:1634
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"OG_SILAS_DRONE\"]/buttonText"
 msgstr "无人机"
 
-#: src-en/data/hyperspace.xml.append:1622
+#: src-en/data/hyperspace.xml.append:1635
 msgid "data/hyperspace.xml.append$//powerEffect[@name=\"OG_SILAS_DRONE\"]/tooltip"
 msgstr ""
 "[冷却：10秒 持续时间：10秒]\n"
-"部署一架能够锁定所有类型弹丸和无人机的防御无人机，可摧毁弹丸但只能眩晕无人机"
-"。"
+"部署一架能够锁定所有类型弹丸和无人机的防御无人机，可摧毁弹丸但只能眩晕无人机。"
 
-#: src-en/data/hyperspace.xml.append:1680
+#: src-en/data/hyperspace.xml.append:1693
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"unique_og_iron_diplomat\"]/powerEffect/buttonText"
 msgstr "恐慌"
 
-#: src-en/data/hyperspace.xml.append:1681
+#: src-en/data/hyperspace.xml.append:1694
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"unique_og_iron_diplomat\"]/powerEffect/tooltip"
 msgstr ""
@@ -332,221 +311,221 @@ msgstr ""
 "变为可控状态，能够以正常速率战斗、修理和操作。\n"
 "在生命值低于25时激活。"
 
-#: src-en/data/hyperspace.xml.append:1791
+#: src-en/data/hyperspace.xml.append:1804
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[6]/mod-"
 "append:page/section[1]/@text"
 msgstr "昔日卫队"
 
-#: src-en/data/hyperspace.xml.append:1793
+#: src-en/data/hyperspace.xml.append:1806
 msgid "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON\"]/name"
 msgstr "铁幕守望"
 
-#: src-en/data/hyperspace.xml.append:1802
+#: src-en/data/hyperspace.xml.append:1815
 msgid "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_DAWN\"]/name"
 msgstr "新黎明"
 
-#: src-en/data/hyperspace.xml.append:1811
+#: src-en/data/hyperspace.xml.append:1824
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON_NEUTRON\"]/name"
 msgstr "禁区"
 
-#: src-en/data/hyperspace.xml.append:1820
+#: src-en/data/hyperspace.xml.append:1833
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON_NEUTRON_IRRADIATED\"]/name"
 msgstr "辐射区"
 
-#: src-en/data/hyperspace.xml.append:1829
+#: src-en/data/hyperspace.xml.append:1842
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[6]/mod-"
 "append:page/section[2]/@text"
 msgstr "昔日卫队"
 
-#: src-en/data/hyperspace.xml.append:1831
+#: src-en/data/hyperspace.xml.append:1844
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/name"
 msgstr "新黎明运输舰"
 
-#: src-en/data/hyperspace.xml.append:1832
+#: src-en/data/hyperspace.xml.append:1845
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/secretDescription"
 msgstr "从新黎明战利品运输舰上获取战利品。"
 
-#: src-en/data/hyperspace.xml.append:1833
+#: src-en/data/hyperspace.xml.append:1846
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/description"
 msgstr "从新黎明战利品运输舰上获取穿刺激光 I。"
 
-#: src-en/data/hyperspace.xml.append:1835
+#: src-en/data/hyperspace.xml.append:1848
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/header"
 msgstr "战利品已获得"
 
-#: src-en/data/hyperspace.xml.append:1839
+#: src-en/data/hyperspace.xml.append:1852
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/name"
 msgstr "午夜烈阳运输舰"
 
-#: src-en/data/hyperspace.xml.append:1840
+#: src-en/data/hyperspace.xml.append:1853
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/secretDescription"
 msgstr "从午夜烈阳运输舰获得战利品。"
 
-#: src-en/data/hyperspace.xml.append:1841
+#: src-en/data/hyperspace.xml.append:1854
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/description"
 msgstr "从午夜烈阳运输舰获得三重激光 II。"
 
-#: src-en/data/hyperspace.xml.append:1843
+#: src-en/data/hyperspace.xml.append:1856
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/header"
 msgstr "战利品已获得"
 
-#: src-en/data/hyperspace.xml.append:1847
+#: src-en/data/hyperspace.xml.append:1860
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/name"
 msgstr "星盗会战列巡洋舰"
 
-#: src-en/data/hyperspace.xml.append:1848
+#: src-en/data/hyperspace.xml.append:1861
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/secretDescription"
 msgstr "从星盗会战列巡洋舰获得战利品炮塔。"
 
-#: src-en/data/hyperspace.xml.append:1849
+#: src-en/data/hyperspace.xml.append:1862
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/description"
 msgstr "从星盗会战列巡洋舰获得辐射光点炮塔。"
 
-#: src-en/data/hyperspace.xml.append:1851
+#: src-en/data/hyperspace.xml.append:1864
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/header"
 msgstr "获得炮塔"
 
-#: src-en/data/hyperspace.xml.append:1855
+#: src-en/data/hyperspace.xml.append:1868
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/name"
 msgstr "异猎会战列巡洋舰"
 
-#: src-en/data/hyperspace.xml.append:1856
+#: src-en/data/hyperspace.xml.append:1869
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/secretDescription"
 msgstr "从异猎会战列巡洋舰获得战利品炮塔。"
 
-#: src-en/data/hyperspace.xml.append:1857
+#: src-en/data/hyperspace.xml.append:1870
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/description"
 msgstr "从异猎会战列巡洋舰获得辐射激光炮塔。"
 
-#: src-en/data/hyperspace.xml.append:1859
+#: src-en/data/hyperspace.xml.append:1872
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/header"
 msgstr "获得炮塔"
 
-#: src-en/data/hyperspace.xml.append:1863
+#: src-en/data/hyperspace.xml.append:1876
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/name"
 msgstr "水晶帝国战列巡洋舰"
 
-#: src-en/data/hyperspace.xml.append:1864
+#: src-en/data/hyperspace.xml.append:1877
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/secretDescription"
 msgstr "从帝国战列巡洋舰获得战利品炮塔。"
 
-#: src-en/data/hyperspace.xml.append:1865
+#: src-en/data/hyperspace.xml.append:1878
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/description"
 msgstr "从帝国战列巡洋舰获得水晶空雷炮塔。"
 
-#: src-en/data/hyperspace.xml.append:1867
+#: src-en/data/hyperspace.xml.append:1880
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/header"
 msgstr "获得炮塔"
 
-#: src-en/data/hyperspace.xml.append:1879
+#: src-en/data/hyperspace.xml.append:1892
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/name"
 msgstr "炮塔模块"
 
-#: src-en/data/hyperspace.xml.append:1880
+#: src-en/data/hyperspace.xml.append:1893
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/description"
 msgstr "击败掠夺者 C 型变元舰，并获取轻型充能炮塔。"
 
-#: src-en/data/hyperspace.xml.append:1882
+#: src-en/data/hyperspace.xml.append:1895
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/header"
 msgstr "变元星舰已被击败"
 
-#: src-en/data/hyperspace.xml.append:1896
+#: src-en/data/hyperspace.xml.append:1909
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[7]/mod:findLike/mod-"
 "append:category/customTitle"
 msgstr "炮塔系统"
 
-#: src-en/data/hyperspace.xml.append:1938
+#: src-en/data/hyperspace.xml.append:1951
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[1]/customTitle"
 msgstr "今日武器 [33%折扣]"
 
-#: src-en/data/hyperspace.xml.append:1958
+#: src-en/data/hyperspace.xml.append:1971
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[2]/customTitle"
 msgstr "今日无人机 [33%折扣]"
 
-#: src-en/data/hyperspace.xml.append:1978
+#: src-en/data/hyperspace.xml.append:1991
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[3]/customTitle"
 msgstr "今日增强部件 [33%折扣]"
 
-#: src-en/data/hyperspace.xml.append:1998
+#: src-en/data/hyperspace.xml.append:2011
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[4]/customTitle"
 msgstr "炮塔"
 
-#: src-en/data/hyperspace.xml.append:2031
+#: src-en/data/hyperspace.xml.append:2044
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[8]/customTitle"
 msgstr "船员"
 
-#: src-en/data/hyperspace.xml.append:2039
+#: src-en/data/hyperspace.xml.append:2052
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[9]/customTitle"
 msgstr "核心系统"
 
-#: src-en/data/hyperspace.xml.append:2057
+#: src-en/data/hyperspace.xml.append:2070
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[10]/customTitle"
 msgstr "辅助系统"
 
-#: src-en/data/hyperspace.xml.append:2070
+#: src-en/data/hyperspace.xml.append:2083
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[11]/customTitle"
 msgstr "炮塔系统"
 
-#: src-en/data/hyperspace.xml.append:2108
+#: src-en/data/hyperspace.xml.append:2121
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[1]/customTitle"
 msgstr "炮塔"
 
-#: src-en/data/hyperspace.xml.append:2141
+#: src-en/data/hyperspace.xml.append:2154
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[5]/customTitle"
 msgstr "船员"
 
-#: src-en/data/hyperspace.xml.append:2149
+#: src-en/data/hyperspace.xml.append:2162
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[6]/customTitle"
 msgstr "炮塔系统"
 
-#: src-en/data/hyperspace.xml.append:2172
+#: src-en/data/hyperspace.xml.append:2185
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[3]/category[1]/customTitle"

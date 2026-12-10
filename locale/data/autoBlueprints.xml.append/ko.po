@@ -5,197 +5,197 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src-en/data/autoBlueprints.xml.append:303
+#: src-en/data/autoBlueprints.xml.append:299
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_SCOUT\"]/class"
 msgstr "아이언 워치 정찰기"
 
-#: src-en/data/autoBlueprints.xml.append:327
+#: src-en/data/autoBlueprints.xml.append:323
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_INFILTRATOR\"]/class"
 msgstr "아이언 워치 침투선"
 
-#: src-en/data/autoBlueprints.xml.append:352
+#: src-en/data/autoBlueprints.xml.append:348
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_OUTRIDER\"]/class"
 msgstr "아이언 워치 선도함"
 
-#: src-en/data/autoBlueprints.xml.append:377
+#: src-en/data/autoBlueprints.xml.append:373
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_BOMBER\"]/class"
 msgstr "아이언 워치 폭격기"
 
-#: src-en/data/autoBlueprints.xml.append:403
+#: src-en/data/autoBlueprints.xml.append:399
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_CORVETTE\"]/class"
 msgstr "아이언 워치 초계함"
 
-#: src-en/data/autoBlueprints.xml.append:430
+#: src-en/data/autoBlueprints.xml.append:426
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_FIGHTER\"]/class"
 msgstr "아이언 워치 전투기"
 
-#: src-en/data/autoBlueprints.xml.append:458
+#: src-en/data/autoBlueprints.xml.append:454
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_TRANSPORT\"]/class"
 msgstr "아이언 워치 수송선"
 
-#: src-en/data/autoBlueprints.xml.append:487
+#: src-en/data/autoBlueprints.xml.append:483
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_RAIDER\"]/class"
 msgstr "아이언 워치 습격선"
 
-#: src-en/data/autoBlueprints.xml.append:517
+#: src-en/data/autoBlueprints.xml.append:513
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_GUARD\"]/class"
 msgstr "아이언 워치 경비정"
 
-#: src-en/data/autoBlueprints.xml.append:547
+#: src-en/data/autoBlueprints.xml.append:543
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_EXECUTOR\"]/class"
 msgstr "아이언 워치 집행함"
 
-#: src-en/data/autoBlueprints.xml.append:576
+#: src-en/data/autoBlueprints.xml.append:572
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_STATION\"]/class"
 msgstr "아이언 워치 정거장"
 
-#: src-en/data/autoBlueprints.xml.append:602
+#: src-en/data/autoBlueprints.xml.append:598
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_STATION_DAMAGED\"]/class"
 msgstr "아이언 워치 정거장"
 
-#: src-en/data/autoBlueprints.xml.append:722
+#: src-en/data/autoBlueprints.xml.append:718
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_SCOUT\"]/class"
 msgstr "뉴 던 정찰기"
 
-#: src-en/data/autoBlueprints.xml.append:747
+#: src-en/data/autoBlueprints.xml.append:743
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_INFILTRATOR\"]/class"
 msgstr "뉴 던 침투선"
 
-#: src-en/data/autoBlueprints.xml.append:773
+#: src-en/data/autoBlueprints.xml.append:769
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_OUTRIDER\"]/class"
 msgstr "뉴 던 선도함"
 
-#: src-en/data/autoBlueprints.xml.append:799
+#: src-en/data/autoBlueprints.xml.append:795
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_BOMBER\"]/class"
 msgstr "뉴 던 폭격기"
 
-#: src-en/data/autoBlueprints.xml.append:826
+#: src-en/data/autoBlueprints.xml.append:822
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_CORVETTE\"]/class"
 msgstr "뉴 던 초계함"
 
-#: src-en/data/autoBlueprints.xml.append:854
+#: src-en/data/autoBlueprints.xml.append:850
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_FIGHTER\"]/class"
 msgstr "뉴 던 전투기"
 
-#: src-en/data/autoBlueprints.xml.append:883
+#: src-en/data/autoBlueprints.xml.append:879
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_TRANSPORT\"]/class"
 msgstr "뉴 던 수송선"
 
-#: src-en/data/autoBlueprints.xml.append:913
+#: src-en/data/autoBlueprints.xml.append:909
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_RAIDER\"]/class"
 msgstr "뉴 던 순양함"
 
-#: src-en/data/autoBlueprints.xml.append:944
+#: src-en/data/autoBlueprints.xml.append:940
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_GUARD\"]/class"
 msgstr "뉴 던 경비정"
 
-#: src-en/data/autoBlueprints.xml.append:974
+#: src-en/data/autoBlueprints.xml.append:970
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_SYNCHROTRON\"]/class"
 msgstr "뉴 던 초계함"
 
-#: src-en/data/autoBlueprints.xml.append:1003
+#: src-en/data/autoBlueprints.xml.append:999
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_LEGION_ASSAULT_TURRET\"]/class"
 msgstr "군단 강습함"
 
-#: src-en/data/autoBlueprints.xml.append:1030
+#: src-en/data/autoBlueprints.xml.append:1026
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OGT_BOSS_IRON_NORMAL\"]/class"
 msgstr "배회자 순양함"
 
-#: src-en/data/autoBlueprints.xml.append:1058
+#: src-en/data/autoBlueprints.xml.append:1054
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OGT_BOSS_IRON_CHALLENGE\"]/class"
 msgstr "배회자 순양함"
 
-#: src-en/data/autoBlueprints.xml.append:1086
+#: src-en/data/autoBlueprints.xml.append:1082
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OGT_BOSS_IRON_EXTREME\"]/class"
 msgstr "배회자 순양함"
 
-#: src-en/data/autoBlueprints.xml.append:1114
+#: src-en/data/autoBlueprints.xml.append:1110
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OGT_BOSS_IRON_CHAOS\"]/class"
 msgstr "배회자 순양함"
 
-#: src-en/data/autoBlueprints.xml.append:1223
+#: src-en/data/autoBlueprints.xml.append:1219
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_SCOUT\"]/class"
 msgstr "미드나이트 선 정찰기"
 
-#: src-en/data/autoBlueprints.xml.append:1248
+#: src-en/data/autoBlueprints.xml.append:1244
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_INFILTRATOR\"]/class"
 msgstr "미드나이트 선 침투선"
 
-#: src-en/data/autoBlueprints.xml.append:1274
+#: src-en/data/autoBlueprints.xml.append:1270
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_OUTRIDER\"]/class"
 msgstr "미드나이트 선 선도함"
 
-#: src-en/data/autoBlueprints.xml.append:1300
+#: src-en/data/autoBlueprints.xml.append:1296
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_BOMBER\"]/class"
 msgstr "미드나이트 선 폭격기"
 
-#: src-en/data/autoBlueprints.xml.append:1328
+#: src-en/data/autoBlueprints.xml.append:1324
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_CORVETTE\"]/class"
 msgstr "미드나이트 선 초계함"
 
-#: src-en/data/autoBlueprints.xml.append:1357
+#: src-en/data/autoBlueprints.xml.append:1353
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_FIGHTER\"]/class"
 msgstr "미드나이트 선 전투기"
 
-#: src-en/data/autoBlueprints.xml.append:1387
+#: src-en/data/autoBlueprints.xml.append:1383
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_TRANSPORT\"]/class"
 msgstr "미드나이트 선 수송선"
 
-#: src-en/data/autoBlueprints.xml.append:1417
+#: src-en/data/autoBlueprints.xml.append:1413
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_GUARD\"]/class"
 msgstr "미드나이트 선 전함"
 
-#: src-en/data/autoBlueprints.xml.append:1447
+#: src-en/data/autoBlueprints.xml.append:1443
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_HUNTER\"]/class"
 msgstr "미드나이트 선 추적함"
 
-#: src-en/data/autoBlueprints.xml.append:3039
+#: src-en/data/autoBlueprints.xml.append:3035
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_SLUG_BATTLECRUISER\"]/class"
 msgstr "도둑정 순양전함"
 
-#: src-en/data/autoBlueprints.xml.append:3063
+#: src-en/data/autoBlueprints.xml.append:3059
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_CLAN_BATTLECRUISER\"]/class"
 msgstr "길드 순양전함"
 
-#: src-en/data/autoBlueprints.xml.append:3087
+#: src-en/data/autoBlueprints.xml.append:3083
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_CRYSTAL_BATTLECRUISER\"]/class"
 msgstr "제국 순양전함"

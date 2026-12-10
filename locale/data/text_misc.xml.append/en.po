@@ -318,7 +318,7 @@ msgstr "System Equaliser installed"
 
 #: src-en/data/text_misc.xml.append:97
 msgid "data/text_misc.xml.append$//text[@name=\"og_lua_equaliser_level\"]"
-msgstr "Equalises and reduces damage by: %d%%"
+msgstr "%d%% Damage Reduction"
 
 #: src-en/data/text_misc.xml.append:98
 msgid "data/text_misc.xml.append$//text[@name=\"og_lua_equaliser_button_hover\"]"

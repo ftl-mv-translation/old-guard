@@ -4,14 +4,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 16:40+0000\n"
-"Last-Translator: Ukn <bbg100bbg@gmail.com>\n"
-"Language-Team: Russian <https://weblate.hyperq.be/projects/the-old-guard/"
-"datahyperspace-xml-append/ru/>\n"
-"Language: ru\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/hyperspace.xml.append:151
 msgid ""
@@ -27,10 +19,7 @@ msgid ""
 "append:shipIcon[2]/tooltip"
 msgstr ""
 "Синхротронный барьер:\n"
-"Этот противник защищен от ионного урона и радиации. Вместо этого урон "
-"поглощается системой двигателей в качестве урона системе; у этого противника "
-"повышен максимальный уровень двигателей, но снижена способность уклонения на "
-"10%."
+"Этот противник защищен от ионного урона и радиации. Вместо этого урон поглощается системой двигателей в качестве урона системе; у этого противника повышен максимальный уровень двигателей, но снижена способность уклонения на 10%."
 
 #: src-en/data/hyperspace.xml.append:161
 msgid ""
@@ -38,8 +27,7 @@ msgid ""
 "append:shipIcon[3]/tooltip"
 msgstr ""
 "ОТРАЖАЮЩЕЕ ПОКРЫТИЕ:\n"
-"Уменьшает урон от лучей, попадающих в этот корабль, в два раза, округляя в "
-"меньшую сторону, но не ниже 1."
+"Уменьшает урон от лучей, попадающих в этот корабль, в два раза, округляя в меньшую сторону, но не ниже 1."
 
 #: src-en/data/hyperspace.xml.append:166
 msgid ""
@@ -63,9 +51,7 @@ msgid ""
 "append:shipIcon[6]/tooltip"
 msgstr ""
 "ТУРЕЛИ НОВОГО РАССВЕТА:\n"
-"Этот враг обладает турелями Нового рассвета. При попадании турели по "
-"помещению оно временно становится уязвимым и получает +1 к повреждению "
-"системы. Однако эти турели также делают уязвимыми собственные системы."
+"Этот враг обладает турелями Нового рассвета. При попадании турели по помещению оно временно становится уязвимым и получает +1 к повреждению системы. Однако эти турели также делают уязвимыми собственные системы."
 
 #: src-en/data/hyperspace.xml.append:181
 msgid ""
@@ -73,8 +59,7 @@ msgid ""
 "append:shipIcon[7]/tooltip"
 msgstr ""
 "ЛИНЕЙНЫЙ КРЕЙСЕР:\n"
-"Этот противник оснащен специальной турельной технологией. Уничтожьте его, "
-"чтобы заполучить прототип турели."
+"Этот противник оснащен специальной турельной технологией. Уничтожьте его, чтобы заполучить прототип турели."
 
 #: src-en/data/hyperspace.xml.append:230
 msgid ""
@@ -271,8 +256,8 @@ msgstr "Корабль-призрак"
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"SHIP_ACH_OG_DRIFTER_2\"]/description"
 msgstr ""
-"На корабле класса \"Дрифтер\": выиграйте сражение, при этом все члены вашего "
-"экипажа должны остаться в живых и находиться на вражеском корабле."
+"На корабле класса \"Дрифтер\": выиграйте сражение, при этом все члены вашего"
+" экипажа должны остаться в живых и находиться на вражеском корабле."
 
 #: src-en/data/hyperspace.xml.append:671
 msgid ""
@@ -296,12 +281,12 @@ msgid ""
 "Weber\"]/@name"
 msgstr "Хорус Вебер"
 
-#: src-en/data/hyperspace.xml.append:1452
+#: src-en/data/hyperspace.xml.append:1465
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"human_og_dawn\"]/powerEffect/buttonText"
 msgstr "МАСКИРОВКА"
 
-#: src-en/data/hyperspace.xml.append:1453
+#: src-en/data/hyperspace.xml.append:1466
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"human_og_dawn\"]/powerEffect/tooltip"
 msgstr ""
@@ -316,268 +301,264 @@ msgstr ""
 "\t\t\t\t\t-Ремонт - 0.75x\n"
 "\t\t\t\t\t-Перемещение - 0.25x"
 
-#: src-en/data/hyperspace.xml.append:1555
+#: src-en/data/hyperspace.xml.append:1568
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"og_midnight_main_power\"]/buttonText"
 msgstr "ХАК"
 
-#: src-en/data/hyperspace.xml.append:1556
+#: src-en/data/hyperspace.xml.append:1569
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"og_midnight_main_power\"]/tooltip"
 msgstr ""
 "[ПЕРЕЗАРЯДКА: ОТСУТСТВУЕТ]\n"
-"\t\t\t\tРазмещает в текущем помещении практически неуничтожимое хакерское "
-"устройство, которое будет неоднократно взламывать систему текущего помещения "
-"до конца боя.\n"
-"\t\t\t\tПри использовании телепортирует Оперативника обратно на его базовый "
-"корабль, если это возможно.\n"
+"\t\t\t\tРазмещает в текущем помещении практически неуничтожимое хакерское устройство, которое будет неоднократно взламывать систему текущего помещения до конца боя.\n"
+"\t\t\t\tПри использовании телепортирует Оперативника обратно на его базовый корабль, если это возможно.\n"
 "\t\t\t\tНе может нацеливаться на оружие, дроны или щиты.\n"
 "\t\t\t\tВзлом длится 10 секунд.\n"
 "\t\t\t\tВремя перезарядки Дрона-взломщика составляет 20 секунд."
 
-#: src-en/data/hyperspace.xml.append:1621
+#: src-en/data/hyperspace.xml.append:1634
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"OG_SILAS_DRONE\"]/buttonText"
 msgstr "ДРОН"
 
-#: src-en/data/hyperspace.xml.append:1622
+#: src-en/data/hyperspace.xml.append:1635
 msgid "data/hyperspace.xml.append$//powerEffect[@name=\"OG_SILAS_DRONE\"]/tooltip"
 msgstr ""
 "[ПЕРЕЗАРЯДКА: 10с  ДЛИТЕЛЬНОСТЬ: 10с]\n"
-"\t\t\t\tРазвертывает защитный дрон, способный наводиться на все типы "
-"снарядов и дронов; уничтожает снаряды, но дроны лишь оглушает."
+"\t\t\t\tРазвертывает защитный дрон, способный наводиться на все типы снарядов и дронов; уничтожает снаряды, но дроны лишь оглушает."
 
-#: src-en/data/hyperspace.xml.append:1680
+#: src-en/data/hyperspace.xml.append:1693
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"unique_og_iron_diplomat\"]/powerEffect/buttonText"
 msgstr "ПАНИКА"
 
-#: src-en/data/hyperspace.xml.append:1681
+#: src-en/data/hyperspace.xml.append:1694
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"unique_og_iron_diplomat\"]/powerEffect/tooltip"
 msgstr ""
 "[ПЕРЕЗАРЯДКА: 5с  ДЛИТЕЛЬНОСТЬ: 20с]\n"
-"\t\t\t\tСтановится управляемым, способным вести бой, осуществлять ремонт и "
-"обслуживать системы на обычном уровне.\n"
+"\t\t\t\tСтановится управляемым, способным вести бой, осуществлять ремонт и обслуживать системы на обычном уровне.\n"
 "\t\t\t\tАктивируется при уровне здоровья ниже 25."
 
-#: src-en/data/hyperspace.xml.append:1791
+#: src-en/data/hyperspace.xml.append:1804
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[6]/mod-"
 "append:page/section[1]/@text"
 msgstr "The Old Guard"
 
-#: src-en/data/hyperspace.xml.append:1793
+#: src-en/data/hyperspace.xml.append:1806
 msgid "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON\"]/name"
 msgstr "Железный дозор"
 
-#: src-en/data/hyperspace.xml.append:1802
+#: src-en/data/hyperspace.xml.append:1815
 msgid "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_DAWN\"]/name"
 msgstr "Новый рассвет"
 
-#: src-en/data/hyperspace.xml.append:1811
+#: src-en/data/hyperspace.xml.append:1824
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON_NEUTRON\"]/name"
 msgstr "Зона отчуждения"
 
-#: src-en/data/hyperspace.xml.append:1820
+#: src-en/data/hyperspace.xml.append:1833
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON_NEUTRON_IRRADIATED\"]/name"
 msgstr "Облученный"
 
-#: src-en/data/hyperspace.xml.append:1829
+#: src-en/data/hyperspace.xml.append:1842
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[6]/mod-"
 "append:page/section[2]/@text"
 msgstr "The Old Guard"
 
-#: src-en/data/hyperspace.xml.append:1831
+#: src-en/data/hyperspace.xml.append:1844
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/name"
 msgstr "Транспорт Нового рассвета"
 
-#: src-en/data/hyperspace.xml.append:1832
+#: src-en/data/hyperspace.xml.append:1845
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/secretDescription"
 msgstr "Получите прототип с транспорта Нового рассвета."
 
-#: src-en/data/hyperspace.xml.append:1833
+#: src-en/data/hyperspace.xml.append:1846
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/description"
 msgstr ""
-"Получите Пронзающий лазер мод. I из транспорта с прототипами Нового рассвета."
+"Получите Пронзающий лазер мод. I из транспорта с прототипами Нового "
+"рассвета."
 
-#: src-en/data/hyperspace.xml.append:1835
+#: src-en/data/hyperspace.xml.append:1848
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/header"
 msgstr "Прототип получен"
 
-#: src-en/data/hyperspace.xml.append:1839
+#: src-en/data/hyperspace.xml.append:1852
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/name"
 msgstr "Транспортник Полуночного солнца"
 
-#: src-en/data/hyperspace.xml.append:1840
+#: src-en/data/hyperspace.xml.append:1853
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/secretDescription"
 msgstr "Получите прототип из транспортника Полуночного солнца."
 
-#: src-en/data/hyperspace.xml.append:1841
+#: src-en/data/hyperspace.xml.append:1854
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/description"
 msgstr "Получите Тройной лазер мод. II из транспортника Полуночного солнца."
 
-#: src-en/data/hyperspace.xml.append:1843
+#: src-en/data/hyperspace.xml.append:1856
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/header"
 msgstr "Прототип получен"
 
-#: src-en/data/hyperspace.xml.append:1847
+#: src-en/data/hyperspace.xml.append:1860
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/name"
 msgstr "Линейный крейсер Клептократии"
 
-#: src-en/data/hyperspace.xml.append:1848
+#: src-en/data/hyperspace.xml.append:1861
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/secretDescription"
 msgstr "Получите прототипную турель с линейного крейсера Клептократии."
 
-#: src-en/data/hyperspace.xml.append:1849
+#: src-en/data/hyperspace.xml.append:1862
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/description"
-msgstr "Получите Облучающую точечную турель с линейного крейсера Клептократии."
+msgstr ""
+"Получите Облучающую точечную турель с линейного крейсера Клептократии."
 
-#: src-en/data/hyperspace.xml.append:1851
+#: src-en/data/hyperspace.xml.append:1864
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/header"
 msgstr "Турель получена"
 
-#: src-en/data/hyperspace.xml.append:1855
+#: src-en/data/hyperspace.xml.append:1868
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/name"
 msgstr "Линейный крейсер Гильдии"
 
-#: src-en/data/hyperspace.xml.append:1856
+#: src-en/data/hyperspace.xml.append:1869
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/secretDescription"
 msgstr "Получите прототипную турель с линейного крейсера Гильдии."
 
-#: src-en/data/hyperspace.xml.append:1857
+#: src-en/data/hyperspace.xml.append:1870
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/description"
 msgstr "Получите Облучающую лазерную турель с линейного крейсера Гильдии."
 
-#: src-en/data/hyperspace.xml.append:1859
+#: src-en/data/hyperspace.xml.append:1872
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/header"
 msgstr "Турель получена"
 
-#: src-en/data/hyperspace.xml.append:1863
+#: src-en/data/hyperspace.xml.append:1876
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/name"
 msgstr "Линейный крейсер Империи"
 
-#: src-en/data/hyperspace.xml.append:1864
+#: src-en/data/hyperspace.xml.append:1877
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/secretDescription"
 msgstr "Получите прототипную турель с линейного крейсера Империи."
 
-#: src-en/data/hyperspace.xml.append:1865
+#: src-en/data/hyperspace.xml.append:1878
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/description"
 msgstr "Получите Пусковую осколочную турель с линейного крейсера Гильдии."
 
-#: src-en/data/hyperspace.xml.append:1867
+#: src-en/data/hyperspace.xml.append:1880
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/header"
 msgstr "Турель получена"
 
-#: src-en/data/hyperspace.xml.append:1879
+#: src-en/data/hyperspace.xml.append:1892
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/name"
 msgstr "Поддержка турели"
 
-#: src-en/data/hyperspace.xml.append:1880
+#: src-en/data/hyperspace.xml.append:1893
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/description"
-msgstr ""
-"Победите Ренегатов класса \"Рейдер\" В и получите легкую зарядную турель."
+msgstr "Победите Ренегатов класса \"Рейдер\" В и получите легкую зарядную турель."
 
-#: src-en/data/hyperspace.xml.append:1882
+#: src-en/data/hyperspace.xml.append:1895
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/header"
 msgstr "Ренегат побежден"
 
-#: src-en/data/hyperspace.xml.append:1896
+#: src-en/data/hyperspace.xml.append:1909
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[7]/mod:findLike/mod-"
 "append:category/customTitle"
 msgstr "СИСТЕМЫ ТУРЕЛЕЙ"
 
-#: src-en/data/hyperspace.xml.append:1938
+#: src-en/data/hyperspace.xml.append:1951
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[1]/customTitle"
 msgstr "ОРУЖИЕ ДНЯ [СКИДКА 33%]"
 
-#: src-en/data/hyperspace.xml.append:1958
+#: src-en/data/hyperspace.xml.append:1971
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[2]/customTitle"
 msgstr "ДРОНЫ ДНЯ [СКИДКА 33%]"
 
-#: src-en/data/hyperspace.xml.append:1978
+#: src-en/data/hyperspace.xml.append:1991
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[3]/customTitle"
 msgstr "МОДУЛИ ДНЯ [СКИДКА 33%]"
 
-#: src-en/data/hyperspace.xml.append:1998
+#: src-en/data/hyperspace.xml.append:2011
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[4]/customTitle"
 msgstr "ТУРЕЛИ"
 
-#: src-en/data/hyperspace.xml.append:2031
+#: src-en/data/hyperspace.xml.append:2044
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[8]/customTitle"
 msgstr "ЭКИПАЖ"
 
-#: src-en/data/hyperspace.xml.append:2039
+#: src-en/data/hyperspace.xml.append:2052
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[9]/customTitle"
 msgstr "ОСНОВНЫЕ СИСТЕМЫ"
 
-#: src-en/data/hyperspace.xml.append:2057
+#: src-en/data/hyperspace.xml.append:2070
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[10]/customTitle"
 msgstr "ДОПОЛНИТЕЛЬНЫЕ СИСТЕМЫ"
 
-#: src-en/data/hyperspace.xml.append:2070
+#: src-en/data/hyperspace.xml.append:2083
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[11]/customTitle"
 msgstr "СИСТЕМЫ ТУРЕЛЕЙ"
 
-#: src-en/data/hyperspace.xml.append:2108
+#: src-en/data/hyperspace.xml.append:2121
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[1]/customTitle"
 msgstr "ТУРЕЛИ"
 
-#: src-en/data/hyperspace.xml.append:2141
+#: src-en/data/hyperspace.xml.append:2154
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[5]/customTitle"
 msgstr "ЭКИПАЖ"
 
-#: src-en/data/hyperspace.xml.append:2149
+#: src-en/data/hyperspace.xml.append:2162
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[6]/customTitle"
 msgstr "СИСТЕМЫ ТУРЕЛЕЙ"
 
-#: src-en/data/hyperspace.xml.append:2172
+#: src-en/data/hyperspace.xml.append:2185
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[3]/category[1]/customTitle"

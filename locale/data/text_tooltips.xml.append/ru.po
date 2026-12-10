@@ -4,14 +4,6 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"PO-Revision-Date: 2026-12-10 16:41+0000\n"
-"Last-Translator: Ukn <bbg100bbg@gmail.com>\n"
-"Language-Team: Russian <https://weblate.hyperq.be/projects/the-old-guard/"
-"datatext_tooltipsxmlappend/ru/>\n"
-"Language: ru\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/text_tooltips.xml.append:2
 msgid "data/text_tooltips.xml.append$//text[@name=\"tip_og_turret\"]"
@@ -20,8 +12,8 @@ msgstr "Совет: турели должны быть оснащены сист
 #: src-en/data/text_tooltips.xml.append:3
 msgid "data/text_tooltips.xml.append$//text[@name=\"tip_og_turret_mini\"]"
 msgstr ""
-"Совет: турели должны быть оснащены системой управления турелями. Микротурели "
-"могут быть установлены как в малые, так и в большие слоты для турелей."
+"Совет: турели должны быть оснащены системой управления турелями. Микротурели"
+" могут быть установлены как в малые, так и в большие слоты для турелей."
 
 #: src-en/data/text_tooltips.xml.append:4
 msgid "data/text_tooltips.xml.append$//text[@name=\"tip_og_turret_base\"]"
@@ -151,7 +143,8 @@ msgstr "Управление турелью: питает вражескую т�
 #: src-en/data/text_tooltips.xml.append:28
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_og_equaliser\"]"
 msgstr ""
-"Системный эквалайзер: выравнивает урон, наносимый выбранным системам корабля."
+"Системный эквалайзер: выравнивает урон, наносимый выбранным системам "
+"корабля."
 
 #: src-en/data/text_tooltips.xml.append:29
 msgid "data/text_tooltips.xml.append$//text[@name=\"tooltip_og_equaliser_enemy\"]"
@@ -261,462 +254,416 @@ msgid "data/text_tooltips.xml.append$//text[@name=\"hack_og_equaliser_player\"]"
 msgstr "СИСТЕМА ВЗЛОМАНА: СИСТЕМА ЗАВИСЛА."
 
 #: src-en/data/text_tooltips.xml.append:57
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_time\"]"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_stats\"]"
 msgstr ""
-"Характеристики:\\n"
-"Время перезарядки:"
 
 #: src-en/data/text_tooltips.xml.append:58
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_charges\"]"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_power\"]"
 msgstr ""
-"\\n"
-"Макс. очередь: %d"
 
 #: src-en/data/text_tooltips.xml.append:59
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_amount\"]"
-msgstr ""
-"\\n"
-"Выстрелов в очереди: %d"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_time\"]"
+msgstr "Характеристики:\\nВремя перезарядки:"
 
 #: src-en/data/text_tooltips.xml.append:60
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_ammo\"]"
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_power_reduction\"]"
 msgstr ""
-"\\n"
-"Потребление боеголовок: %g"
 
 #: src-en/data/text_tooltips.xml.append:61
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_chain\"]"
-msgstr ""
-"\\n"
-"Эффект цепи: снижение времени перезарядки на %d%%"
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_charges\"]"
+msgstr "\\nМакс. очередь: %d"
 
 #: src-en/data/text_tooltips.xml.append:62
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_chainCap\"]"
-msgstr ""
-"\\n"
-"Мин. перезарядка цепи: %d%% (после %d-го залпа)"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_amount\"]"
+msgstr "\\nВыстрелов в очереди: %d"
 
 #: src-en/data/text_tooltips.xml.append:63
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_rotation\"]"
-msgstr ""
-"\\n\\n"
-"Скорость вращения: %d"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_ammo\"]"
+msgstr "\\nПотребление боеголовок: %g"
 
 #: src-en/data/text_tooltips.xml.append:64
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_radius\"]"
-msgstr ""
-"\\n"
-"Разброс выстрела: %d"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_chain\"]"
+msgstr "\\nЭффект цепи: снижение времени перезарядки на %d%%"
 
 #: src-en/data/text_tooltips.xml.append:65
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_rate\"]"
-msgstr ""
-"\\n"
-"Скорость стрельбы: ­"
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_chainCap\"]"
+msgstr "\\nМин. перезарядка цепи: %d%% (после %d-го залпа)"
 
 #: src-en/data/text_tooltips.xml.append:66
 msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_autofire\"]"
-msgstr ""
-"\\n"
-"Количество выстрелов в очереди: Атака:%s/Защита:%s"
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_rotation\"]"
+msgstr "\\n\\nСкорость вращения: %d"
 
 #: src-en/data/text_tooltips.xml.append:67
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_target\"]"
-msgstr ""
-"\\n"
-"Цель снаряда: %s"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_radius\"]"
+msgstr "\\nРазброс выстрела: %d"
+
+#: src-en/data/text_tooltips.xml.append:68
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_rate\"]"
+msgstr "\\nСкорость стрельбы: ­"
 
 #: src-en/data/text_tooltips.xml.append:69
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_damage\"]"
-msgstr ""
-"\\n"
-"Урон корпусу: %d"
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_autofire\"]"
+msgstr "\\nКоличество выстрелов в очереди: Атака:%s/Защита:%s"
 
 #: src-en/data/text_tooltips.xml.append:70
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_sysDamage\"]"
-msgstr ""
-"\\n"
-"Урон системам: %d"
-
-#: src-en/data/text_tooltips.xml.append:71
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_persDamage\"]"
-msgstr ""
-"\\n"
-"Урон экипажу: %d"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_target\"]"
+msgstr "\\nЦель снаряда: %s"
 
 #: src-en/data/text_tooltips.xml.append:72
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_ionDamage\"]"
-msgstr ""
-"\\n"
-"Ионный урон: %d"
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_damage\"]"
+msgstr "\\nУрон корпусу: %d"
 
 #: src-en/data/text_tooltips.xml.append:73
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_pierce\"]"
-msgstr ""
-"\\n"
-"Пробивание щита: %d"
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_sysDamage\"]"
+msgstr "\\nУрон системам: %d"
 
 #: src-en/data/text_tooltips.xml.append:74
 msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_hullBust\"]"
-msgstr ""
-"\\n"
-"Двойной урон отсекам без систем"
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_persDamage\"]"
+msgstr "\\nУрон экипажу: %d"
 
 #: src-en/data/text_tooltips.xml.append:75
 msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_lockdown\"]"
-msgstr ""
-"\\n"
-"Запирает отсеки при попадании"
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_ionDamage\"]"
+msgstr "\\nИонный урон: %d"
+
+#: src-en/data/text_tooltips.xml.append:76
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_pierce\"]"
+msgstr "\\nПробивание щита: %d"
 
 #: src-en/data/text_tooltips.xml.append:77
 msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_fireChance\"]"
-msgstr ""
-"\\n"
-"Вероятность возгорания: %d%%"
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_hullBust\"]"
+msgstr "\\nДвойной урон отсекам без систем"
 
 #: src-en/data/text_tooltips.xml.append:78
 msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_breachChance\"]"
-msgstr ""
-"\\n"
-"Вероятность пробоины: %d%% (Скорректировано: %d%%)"
-
-#: src-en/data/text_tooltips.xml.append:79
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_stunChance\"]"
-msgstr ""
-"\\n"
-"Вероятность оглушения: %d%% (%d сек.)"
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_lockdown\"]"
+msgstr "\\nЗапирает отсеки при попадании"
 
 #: src-en/data/text_tooltips.xml.append:80
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_effect\"]"
-msgstr ""
-"\\n"
-"Длительность эффекта: %d сек."
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_fireChance\"]"
+msgstr "\\nВероятность возгорания: %d%%"
+
+#: src-en/data/text_tooltips.xml.append:81
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_breachChance\"]"
+msgstr "\\nВероятность пробоины: %d%% (Скорректировано: %d%%)"
 
 #: src-en/data/text_tooltips.xml.append:82
 msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_neutron_damage\"]"
-msgstr ""
-"\\n"
-"Урон луча: %g в сек."
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_stunChance\"]"
+msgstr "\\nВероятность оглушения: %d%% (%d сек.)"
 
 #: src-en/data/text_tooltips.xml.append:83
-msgid ""
-"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_neutron_duration\"]"
-msgstr ""
-"\\n"
-"Длительность луча: %.1f сек."
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_effect\"]"
+msgstr "\\nДлительность эффекта: %d сек."
 
 #: src-en/data/text_tooltips.xml.append:85
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_price\"]"
-msgstr ""
-"\\n\\n"
-"Покупка: %d~   -   Продажа: %d~\\n"
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_neutron_damage\"]"
+msgstr "\\nУрон луча: %g в сек."
 
 #: src-en/data/text_tooltips.xml.append:86
+msgid ""
+"data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_neutron_duration\"]"
+msgstr "\\nДлительность луча: %.1f сек."
+
+#: src-en/data/text_tooltips.xml.append:88
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_price\"]"
+msgstr "\\n\\nПокупка: %d~   -   Продажа: %d~\\n"
+
+#: src-en/data/text_tooltips.xml.append:89
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_stats_price_short\"]"
 msgstr "\\n\\n%d~   -   %d~"
 
-#: src-en/data/text_tooltips.xml.append:88
+#: src-en/data/text_tooltips.xml.append:91
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_power_increase\"]"
 msgstr "Быстрое время перезарядки"
 
-#: src-en/data/text_tooltips.xml.append:90
+#: src-en/data/text_tooltips.xml.append:93
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_button_offence\"]"
 msgstr "Перевести турель в оборонительный режим."
 
-#: src-en/data/text_tooltips.xml.append:91
+#: src-en/data/text_tooltips.xml.append:94
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_button_defence\"]"
 msgstr "Перевести турель в атакующий режим."
 
-#: src-en/data/text_tooltips.xml.append:92
+#: src-en/data/text_tooltips.xml.append:95
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_button_autoFire\"]"
 msgstr ""
 "Используйте эту кнопку, чтобы включать и выключать автоматический режим "
-"огня.\\n\\n"
-"ЛЕВ. CTRL + ВЫБОР ЦЕЛИ меняет режим турели на противоположный"
+"огня.\\n\\nЛЕВ. CTRL + ВЫБОР ЦЕЛИ меняет режим турели на противоположный"
 
-#: src-en/data/text_tooltips.xml.append:94
+#: src-en/data/text_tooltips.xml.append:97
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hover_charges\"]"
 msgstr "Заряды: %d/%d"
 
-#: src-en/data/text_tooltips.xml.append:95
+#: src-en/data/text_tooltips.xml.append:98
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hover_time\"]"
-msgstr ""
-"\\n"
-"Время перезарядки: %.1f/%.1f"
+msgstr "\\nВремя перезарядки: %.1f/%.1f"
 
-#: src-en/data/text_tooltips.xml.append:97
+#: src-en/data/text_tooltips.xml.append:100
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_type_none\"]"
 msgstr "Нет"
 
-#: src-en/data/text_tooltips.xml.append:98
+#: src-en/data/text_tooltips.xml.append:101
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_type_drones\"]"
 msgstr "Дроны"
 
-#: src-en/data/text_tooltips.xml.append:99
+#: src-en/data/text_tooltips.xml.append:102
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_type_missiles\"]"
 msgstr "Все твердые снаряды"
 
-#: src-en/data/text_tooltips.xml.append:100
+#: src-en/data/text_tooltips.xml.append:103
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_type_drones_missiles\"]"
 msgstr "Все твердые снаряды и дроны"
 
-#: src-en/data/text_tooltips.xml.append:101
+#: src-en/data/text_tooltips.xml.append:104
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_type_projectiles\"]"
 msgstr "Не твердые снаряды"
 
-#: src-en/data/text_tooltips.xml.append:102
+#: src-en/data/text_tooltips.xml.append:105
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_type_drones_projectiles\"]"
 msgstr "Не твердые снаряды и дроны"
 
-#: src-en/data/text_tooltips.xml.append:103
+#: src-en/data/text_tooltips.xml.append:106
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_type_projectiles_missiles\"]"
 msgstr "Все снаряды"
 
-#: src-en/data/text_tooltips.xml.append:104
+#: src-en/data/text_tooltips.xml.append:107
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_type_all\"]"
 msgstr "Все снаряды и дроны"
 
-#: src-en/data/text_tooltips.xml.append:106
+#: src-en/data/text_tooltips.xml.append:109
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_use\"]"
 msgstr "Использовать %s"
 
-#: src-en/data/text_tooltips.xml.append:107
+#: src-en/data/text_tooltips.xml.append:110
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_use_scrap\"]"
 msgstr "Использовать %s + %d~"
 
-#: src-en/data/text_tooltips.xml.append:108
+#: src-en/data/text_tooltips.xml.append:111
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_finish\"]"
-msgstr "Вы следуете предоставленному чертежу и в итоге получаете новый предмет."
+msgstr ""
+"Вы следуете предоставленному чертежу и в итоге получаете новый предмет."
 
-#: src-en/data/text_tooltips.xml.append:109
+#: src-en/data/text_tooltips.xml.append:112
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_blueprint\"]"
 msgstr "Чертеж:"
 
-#: src-en/data/text_tooltips.xml.append:110
+#: src-en/data/text_tooltips.xml.append:113
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_mystery\"]"
 msgstr "???"
 
-#: src-en/data/text_tooltips.xml.append:111
+#: src-en/data/text_tooltips.xml.append:114
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_requires\"]"
 msgstr "%s, необходимо:"
 
-#: src-en/data/text_tooltips.xml.append:112
+#: src-en/data/text_tooltips.xml.append:115
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_atleast\"]"
 msgstr "\\n  Как минимум %d:"
 
-#: src-en/data/text_tooltips.xml.append:113
+#: src-en/data/text_tooltips.xml.append:116
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_list\"]"
 msgstr "\\n    %s"
 
-#: src-en/data/text_tooltips.xml.append:114
+#: src-en/data/text_tooltips.xml.append:117
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_list_scrap\"]"
 msgstr "\\n    %s + %d~"
 
-#: src-en/data/text_tooltips.xml.append:115
+#: src-en/data/text_tooltips.xml.append:118
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_craft\"]"
 msgstr "Создать этот предмет."
 
-#: src-en/data/text_tooltips.xml.append:116
+#: src-en/data/text_tooltips.xml.append:119
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_craft_unknown\"]"
 msgstr "Неизвестная турель"
 
-#: src-en/data/text_tooltips.xml.append:118
+#: src-en/data/text_tooltips.xml.append:121
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_manage_nevermind\"]"
 msgstr "Неважно."
 
-#: src-en/data/text_tooltips.xml.append:119
+#: src-en/data/text_tooltips.xml.append:122
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_manage_uninstall\"]"
 msgstr "Удаление турели:"
 
-#: src-en/data/text_tooltips.xml.append:120
+#: src-en/data/text_tooltips.xml.append:123
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_manage_empty\"]"
 msgstr "Управление пустой турелью."
 
-#: src-en/data/text_tooltips.xml.append:121
+#: src-en/data/text_tooltips.xml.append:124
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_manage_leave\"]"
 msgstr "Оставить пустым."
 
-#: src-en/data/text_tooltips.xml.append:122
+#: src-en/data/text_tooltips.xml.append:125
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_manage_install\"]"
 msgstr "Установить следующее:"
 
-#: src-en/data/text_tooltips.xml.append:124
+#: src-en/data/text_tooltips.xml.append:127
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_fabricate\"]"
 msgstr "Можно использовать для изготовления:"
 
-#: src-en/data/text_tooltips.xml.append:125
+#: src-en/data/text_tooltips.xml.append:128
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_fabricate_item\"]"
 msgstr "\\n[%s]"
 
-#: src-en/data/text_tooltips.xml.append:126
+#: src-en/data/text_tooltips.xml.append:129
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_fabricate_mystery\"]"
 msgstr "\\n[???]"
 
-#: src-en/data/text_tooltips.xml.append:127
+#: src-en/data/text_tooltips.xml.append:130
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_fabricate_hover\"]"
 msgstr "Можно изготовить:"
 
-#: src-en/data/text_tooltips.xml.append:129
+#: src-en/data/text_tooltips.xml.append:132
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_key_unset\"]"
 msgstr "Не установлено"
 
-#: src-en/data/text_tooltips.xml.append:130
+#: src-en/data/text_tooltips.xml.append:133
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_key_current\"]"
 msgstr "Текущая клавиша:"
 
-#: src-en/data/text_tooltips.xml.append:131
+#: src-en/data/text_tooltips.xml.append:134
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_key_currently\"]"
 msgstr "(в настоящее время это клавиша \\\"%s\\\")"
 
-#: src-en/data/text_tooltips.xml.append:133
+#: src-en/data/text_tooltips.xml.append:136
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_ach_valid\"]"
 msgstr ""
-"\\n"
-"Достижение Перебежчик: Прохождение признано действительным\\n"
-"Текущий экипаж корабля: Действителен"
-
-#: src-en/data/text_tooltips.xml.append:134
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_ach_crew\"]"
-msgstr ""
-"\\n"
-"Достижение Перебежчик: прохождение признано действительным\\n"
-"Текущий экипаж корабля: Недействителен\\n"
-"Недействительный экипаж:"
-
-#: src-en/data/text_tooltips.xml.append:135
-msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_ach_invalid\"]"
-msgstr ""
-"\\n"
-"Достижение Перебежчик: Неудачный забег"
+"\\nДостижение Перебежчик: Прохождение признано действительным\\nТекущий "
+"экипаж корабля: Действителен"
 
 #: src-en/data/text_tooltips.xml.append:137
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_ach_crew\"]"
+msgstr ""
+"\\nДостижение Перебежчик: прохождение признано действительным\\nТекущий "
+"экипаж корабля: Недействителен\\nНедействительный экипаж:"
+
+#: src-en/data/text_tooltips.xml.append:138
+msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_ach_invalid\"]"
+msgstr "\\nДостижение Перебежчик: Неудачный забег"
+
+#: src-en/data/text_tooltips.xml.append:140
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_clone_cannon\"]"
 msgstr "Клон"
 
-#: src-en/data/text_tooltips.xml.append:138
+#: src-en/data/text_tooltips.xml.append:141
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_midnight_hacking_name\"]"
 msgstr "Дрон-взломщик"
 
-#: src-en/data/text_tooltips.xml.append:139
+#: src-en/data/text_tooltips.xml.append:142
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_midnight_hacking_text\"]"
 msgstr ""
-"Дрон-взломщик\\n"
-"Удаляется при прыжке или при полном повреждении системы.\\n\\n"
-"Текущее время: %.1f сек.\\n"
-"Время перехарядки: %d сек.\\n"
-"Продолжительность взлома: %d сек."
+"Дрон-взломщик\\nУдаляется при прыжке или при полном повреждении "
+"системы.\\n\\nТекущее время: %.1f сек.\\nВремя перехарядки: %d "
+"сек.\\nПродолжительность взлома: %d сек."
 
-#: src-en/data/text_tooltips.xml.append:141
+#: src-en/data/text_tooltips.xml.append:144
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_rep_iron\"]"
 msgstr "Репутация Железного дозора"
 
-#: src-en/data/text_tooltips.xml.append:142
+#: src-en/data/text_tooltips.xml.append:145
 msgid "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_rep_dawn\"]"
 msgstr "Репутация Нового рассвета"
 
-#: src-en/data/text_tooltips.xml.append:144
+#: src-en/data/text_tooltips.xml.append:147
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_ancient\"]"
 msgstr "Что-то старое..."
 
-#: src-en/data/text_tooltips.xml.append:145
+#: src-en/data/text_tooltips.xml.append:148
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_clone_cannon\"]"
 msgstr "Что-то сомнительное с этической точки зрения."
 
-#: src-en/data/text_tooltips.xml.append:146
+#: src-en/data/text_tooltips.xml.append:149
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_gatling\"]"
 msgstr "Устроить настоящий ад для своих противников!"
 
-#: src-en/data/text_tooltips.xml.append:147
+#: src-en/data/text_tooltips.xml.append:150
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_prime_laser\"]"
 msgstr "Стоит ему попасть, и ты - труп."
 
-#: src-en/data/text_tooltips.xml.append:148
+#: src-en/data/text_tooltips.xml.append:151
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_prime_defense\"]"
 msgstr "Ангел-хранитель."
 
-#: src-en/data/text_tooltips.xml.append:149
+#: src-en/data/text_tooltips.xml.append:152
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_prime_combat\"]"
 msgstr "Ангел мести."
 
-#: src-en/data/text_tooltips.xml.append:150
+#: src-en/data/text_tooltips.xml.append:153
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_scifi\"]"
 msgstr "НАСТОЯЩАЯ НАУКА!"
 
-#: src-en/data/text_tooltips.xml.append:151
+#: src-en/data/text_tooltips.xml.append:154
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_sylvan\"]"
 msgstr "Ах ты, жадный, кровожадный предатель!"
 
-#: src-en/data/text_tooltips.xml.append:152
+#: src-en/data/text_tooltips.xml.append:155
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_sylvan_honor\"]"
 msgstr "Иди и надери этим повстанцам задницы."
 
-#: src-en/data/text_tooltips.xml.append:153
+#: src-en/data/text_tooltips.xml.append:156
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_chaingun_gold\"]"
 msgstr "Реплика знаменитого пулемета Гатлинга"
 
-#: src-en/data/text_tooltips.xml.append:155
+#: src-en/data/text_tooltips.xml.append:158
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_dd_soulplague\"]"
 msgstr "Вы жаждете новых турелей - а турели жаждут... ну, всего на свете."
 
-#: src-en/data/text_tooltips.xml.append:156
+#: src-en/data/text_tooltips.xml.append:159
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_dd_falseradiance\"]"
 msgstr ""
-"И вот, на восьмой день... ваши враги воскликнули страстным голосом, умоляя о "
-"спасении. Но оно так и не наступило."
+"И вот, на восьмой день... ваши враги воскликнули страстным голосом, умоляя о"
+" спасении. Но оно так и не наступило."
 
-#: src-en/data/text_tooltips.xml.append:157
+#: src-en/data/text_tooltips.xml.append:160
 msgid ""
 "data/text_tooltips.xml.append$//text[@name=\"og_lua_turret_hidename_dd_darkgod\"]"
 msgstr "Дела становятся немного мрачнее, чем хотелось бы, не так ли?"

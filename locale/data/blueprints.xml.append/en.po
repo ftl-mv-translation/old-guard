@@ -198,7 +198,8 @@ msgstr "Micro Turret Control"
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini\"]/desc"
 msgstr ""
-"Powers your ship's turret. Upgrading lowers the charge time of the turret."
+"Powers your ship's turret. Upgrading lowers the charge time of the turret. "
+"Does not consume a system slot."
 
 #: src-en/data/blueprints.xml.append:210
 msgid ""
@@ -209,7 +210,8 @@ msgstr "Micro Turret Control"
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_2\"]/desc"
 msgstr ""
-"Powers your ship's turret. Upgrading lowers the charge time of the turret."
+"Powers your ship's turret. Upgrading lowers the charge time of the turret. "
+"Does not consume a system slot."
 
 #: src-en/data/blueprints.xml.append:225
 msgid ""
@@ -220,7 +222,8 @@ msgstr "Micro Turret Control"
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_3\"]/desc"
 msgstr ""
-"Powers your ship's turret. Upgrading lowers the charge time of the turret."
+"Powers your ship's turret. Upgrading lowers the charge time of the turret. "
+"Does not consume a system slot."
 
 #: src-en/data/blueprints.xml.append:240
 msgid ""
@@ -231,7 +234,8 @@ msgstr "Micro Turret Control"
 msgid ""
 "data/blueprints.xml.append$//systemBlueprint[@name=\"og_turret_mini_4\"]/desc"
 msgstr ""
-"Powers your ship's turret. Upgrading lowers the charge time of the turret."
+"Powers your ship's turret. Upgrading lowers the charge time of the turret. "
+"Does not consume a system slot."
 
 #: src-en/data/blueprints.xml.append:255
 msgid ""
@@ -2722,17 +2726,17 @@ msgstr "YOU SHOULD NEVER SEE THIS"
 
 #: src-en/data/blueprints.xml.append:4628
 msgid ""
-"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_BASE_DAWN\"]/title"
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_FIRE_DAWN\"]/title"
 msgstr "Ion"
 
 #: src-en/data/blueprints.xml.append:4629
 msgid ""
-"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_BASE_DAWN\"]/short"
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_FIRE_DAWN\"]/short"
 msgstr "Ion"
 
 #: src-en/data/blueprints.xml.append:4630
 msgid ""
-"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_BASE_DAWN\"]/desc"
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_FIRE_DAWN\"]/desc"
 msgstr "YOU SHOULD NEVER SEE THIS"
 
 #: src-en/data/blueprints.xml.append:4671
