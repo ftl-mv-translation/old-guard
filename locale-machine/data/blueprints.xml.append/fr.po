@@ -2754,17 +2754,17 @@ msgstr ""
 
 #: src-en/data/blueprints.xml.append:4628
 msgid ""
-"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_BASE_DAWN\"]/title"
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_FIRE_DAWN\"]/title"
 msgstr "Ion"
 
 #: src-en/data/blueprints.xml.append:4629
 msgid ""
-"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_BASE_DAWN\"]/short"
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_FIRE_DAWN\"]/short"
 msgstr "Ion"
 
 #: src-en/data/blueprints.xml.append:4630
 msgid ""
-"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_BASE_DAWN\"]/desc"
+"data/blueprints.xml.append$//weaponBlueprint[@name=\"OG_ION_PROJECTILE_FIRE_DAWN\"]/desc"
 msgstr ""
 
 #: src-en/data/blueprints.xml.append:4671

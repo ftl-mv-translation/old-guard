@@ -1,7 +1,7 @@
 {
   "lang": "fr",
   "originalLang": "en",
-  "version": "3.3",
+  "version": "3.5",
   "translation": {
     "Iron Watch Scout": {
       "advanced": {
@@ -719,6 +719,12 @@
       "done": true
     },
     "Micro Turret Control": {
+      "advanced": {},
+      "deepl": "",
+      "machine": "",
+      "done": true
+    },
+    "Powers your ship's turret. Upgrading lowers the charge time of the turret. Does not consume a system slot.": {
       "advanced": {},
       "deepl": "",
       "machine": "",
@@ -5756,6 +5762,72 @@
       "deepl": "",
       "machine": "",
       "done": true
+    },
+    "Contact Federation command.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contacter le commandement de la Fédération."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "On the vidscreen appears several Federation and Engi officers, as well as Admiral Tully in the centre. \"I have not often seen how those turrets perform, it will be interesting to see the true effectiveness of such a weapon.\"": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Plusieurs officiers de la Fédération et Engis apparaissent sur l'écran, ainsi que l'amiral Tully au centre. \"Je n'ai pas souvent vu ces tourelles à l'œuvre, il sera intéressant de constater l'efficacité réelle d'une telle arme.\""
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "\"Thank you for delivering me here safely, I will try to request help for you personally from Federation Command as a thank you, good luck out there, Captain.\"\n\n[You can now order the Federation Fleet to unleash a salvo against the flagship, use the new button located under the \"Toggle Equipment\" one.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "\"Merci de m'avoir conduit ici en toute sécurité. En guise de remerciement, je demanderai personnellement de l'aide pour vous auprès du commandement de la Fédération. Bonne chance là-bas, Capitaine.\"\n\n[Vous pouvez maintenant ordonner à la flotte de la Fédération de lâcher une salve contre le vaisseau amiral, utilisez le nouveau bouton situé sous celui de \"Basculer l'équipement\".]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Call in fire support.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Demander un appui-feu."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "The Federation Fleet cannot provide fire support at this time.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "La flotte de la Fédération ne peut pas fournir d'appui-feu pour le moment."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Time until the Federation Fleet's fire support is ready again.": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Temps avant que l'appui-feu de la flotte de la Fédération ne soit à nouveau prêt."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
     },
     "You have defeated the New Dawn guard. Whatever might have been in their cargo has for certain been destroyed, but you can at least salvage some supplies from the ship.": {
       "advanced": {
@@ -14726,7 +14798,7 @@
       },
       "deepl": "",
       "machine": "",
-      "done": false
+      "done": true
     },
     "Shop for Turrets.": {
       "advanced": {
@@ -14987,11 +15059,11 @@
       "machine": "",
       "done": false
     },
-    "Secondary Turret Control Upgrade. [Cost: 50~, 5|]": {
+    "Install additional turret systems.": {
       "advanced": {
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Amélioration du contrôle secondaire des tourelles. [Coût : 50~, 5|]"
+          "text": "Installer des systèmes de tourelles supplémentaires."
         }
       },
       "deepl": "",
@@ -15371,28 +15443,6 @@
       "machine": "",
       "done": false
     },
-    "Secondary Turret Control. [ALREADY INSTALLED]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Contrôle secondaire des tourelles. [DÉJÀ INSTALLÉ]"
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
-    "Secondary Turret Control. [Cost: 50~, 5|]": {
-      "advanced": {
-        "12": {
-          "model": "gemini-3.1-flash-lite",
-          "text": "Contrôle secondaire des tourelles. [Coût : 50~, 5|]"
-        }
-      },
-      "deepl": "",
-      "machine": "",
-      "done": false
-    },
     "You are about to install the Overclocked Motors upgrade.\n\t[Effects: Turrets Rotate 50% faster. Can be installed 2 times.]": {
       "advanced": {
         "9": {
@@ -15544,6 +15594,182 @@
         "12": {
           "model": "gemini-3.1-flash-lite",
           "text": "Vous installez le système."
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Secondary Turret Control. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle secondaire des tourelles. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Secondary Turret Control. [Cost: 50~, 5|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle secondaire des tourelles. [Coût : 50~, 5|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Micro Turret Control 1. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle de micro-tourelle 1. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Micro Turret Control 1. [Cost: 40~, 3|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle de micro-tourelle 1. [Coût : 40~, 3|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Micro Turret Control 2. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle de micro-tourelle 2. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Micro Turret Control 2. [Cost: 40~, 3|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle de micro-tourelle 2. [Coût : 40~, 3|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Micro Turret Control 3. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle de micro-tourelle 3. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Micro Turret Control 3. [Cost: 40~, 3|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle de micro-tourelle 3. [Coût : 40~, 3|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Micro Turret Control 4. [ALREADY INSTALLED]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle de micro-tourelle 4. [DÉJÀ INSTALLÉ]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Micro Turret Control 4. [Cost: 40~, 3|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Contrôle de micro-tourelle 4. [Coût : 40~, 3|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Micro Turret Control 1 system.\n\t[Effects: Installs a Micro Turret system, this system does not consume a system slot.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer le système de Contrôle de micro-tourelle 1.\n\t[Effets : Installe un système de micro-tourelle, ce système ne consomme pas d'emplacement de système.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Perform the upgrade. [Cost: 40~, 3|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Effectuer l'amélioration. [Coût : 40~, 3|]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Micro Turret Control 2 system.\n\t[Effects: Installs a Micro Turret system, this system does not consume a system slot.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer le système de Contrôle de micro-tourelle 2.\n\t[Effets : Installe un système de micro-tourelle, ce système ne consomme pas d'emplacement de système.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Micro Turret Control 3 system.\n\t[Effects: Installs a Micro Turret system, this system does not consume a system slot.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer le système de Contrôle de micro-tourelle 3.\n\t[Effets : Installe un système de micro-tourelle, ce système ne consomme pas d'emplacement de système.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "You are about to install the Micro Turret Control 4 system.\n\t[Effects: Installs a Micro Turret system, this system does not consume a system slot.]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Vous êtes sur le point d'installer le système de Contrôle de micro-tourelle 4.\n\t[Effets : Installe un système de micro-tourelle, ce système ne consomme pas d'emplacement de système.]"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Perform the upgrade. [Cost: 20~, 3|]": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Effectuer l'amélioration. [Coût : 20~, 3|]"
         }
       },
       "deepl": "",
@@ -18146,11 +18372,11 @@
       "machine": "",
       "done": false
     },
-    "Equalises and reduces damage by: %d%%": {
+    "%d%% Damage Reduction": {
       "advanced": {
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Égalise et réduit les dégâts de : %d%%"
+          "text": "%d%% de réduction de dégâts"
         }
       },
       "deepl": "",
@@ -18190,22 +18416,22 @@
       "machine": "",
       "done": false
     },
-    "Tip: Turrets have to be equipped to the Turret Control system.": {
+    "Tip: Turrets have to be equipped to the Turret Control system. Each power above the required power reduces charge time, stacking multiplicatively. This turret requires a large turret slots.": {
       "advanced": {
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Astuce : Les tourelles doivent être équipées sur le système de contrôle de tourelle."
+          "text": "Astuce : Les tourelles doivent être équipées sur le système de Contrôle de tourelle. Chaque niveau d'énergie au-dessus de l'énergie requise réduit le temps de recharge, les effets se cumulant de manière multiplicative. Cette tourelle nécessite un grand emplacement de tourelle."
         }
       },
       "deepl": "",
       "machine": "",
       "done": false
     },
-    "Tip: Turrets have to be equipped to the Turret Control system. Micro turrets can be equipped on both small and large turret slots.": {
+    "Tip: Turrets have to be equipped to the Turret Control system. Each power above the required power reduces charge time, stacking multiplicatively. This turret can be equipped to both small and large turret slots.": {
       "advanced": {
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Astuce : Les tourelles doivent être équipées sur le système de contrôle de tourelle. Les micro-tourelles peuvent être équipées sur les emplacements de tourelle petits et grands."
+          "text": "Astuce : Les tourelles doivent être équipées sur le système de Contrôle de tourelle. Chaque niveau d'énergie au-dessus de l'énergie requise réduit le temps de recharge, les effets se cumulant de manière multiplicative. Cette tourelle peut être équipée sur des petits et grands emplacements de tourelle."
         }
       },
       "deepl": "",
@@ -18320,15 +18546,44 @@
       "machine": "",
       "done": false
     },
-    "Stats:\\nCharge Time:": {
+    "Stats:\\n": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Stats :\\nTemps de charge :"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Stats :\\nTemps de charge :"
+          "text": "Statistiques :\\n"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "Required Power: %d": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "Énergie requise : %d"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "\\nCharge Time: %g seconds": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "\\nTemps de recharge : %g secondes"
+        }
+      },
+      "deepl": "",
+      "machine": "",
+      "done": false
+    },
+    "\\nReduction per Extra Power: %d%%": {
+      "advanced": {
+        "12": {
+          "model": "gemini-3.1-flash-lite",
+          "text": "\\nRéduction par unité d'énergie supplémentaire : %d%%"
         }
       },
       "deepl": "",
@@ -18686,15 +18941,11 @@
       "machine": "",
       "done": false
     },
-    "Faster Charge Time": {
+    "More System Power": {
       "advanced": {
-        "9": {
-          "model": "gemini-2.5-flash",
-          "text": "Temps de charge plus rapide"
-        },
         "12": {
           "model": "gemini-3.1-flash-lite",
-          "text": "Temps de charge plus rapide"
+          "text": "Plus d'énergie système"
         }
       },
       "deepl": "",

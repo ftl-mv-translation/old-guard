@@ -347,7 +347,7 @@ msgstr "Égaliseur de système installé"
 
 #: src-en/data/text_misc.xml.append:97
 msgid "data/text_misc.xml.append$//text[@name=\"og_lua_equaliser_level\"]"
-msgstr "Égalise et réduit les dégâts de : %d%%"
+msgstr "%d%% de réduction de dégâts"
 
 #: src-en/data/text_misc.xml.append:98
 msgid "data/text_misc.xml.append$//text[@name=\"og_lua_equaliser_button_hover\"]"
