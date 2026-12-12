@@ -5,197 +5,197 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src-en/data/autoBlueprints.xml.append:303
+#: src-en/data/autoBlueprints.xml.append:299
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_SCOUT\"]/class"
 msgstr "Éclaireur de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:327
+#: src-en/data/autoBlueprints.xml.append:323
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_INFILTRATOR\"]/class"
 msgstr "Infiltré de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:352
+#: src-en/data/autoBlueprints.xml.append:348
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_OUTRIDER\"]/class"
 msgstr "Explorateur de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:377
+#: src-en/data/autoBlueprints.xml.append:373
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_BOMBER\"]/class"
 msgstr "Bombardier de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:403
+#: src-en/data/autoBlueprints.xml.append:399
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_CORVETTE\"]/class"
 msgstr "Corvette de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:430
+#: src-en/data/autoBlueprints.xml.append:426
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_FIGHTER\"]/class"
 msgstr "Chasseur de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:458
+#: src-en/data/autoBlueprints.xml.append:454
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_TRANSPORT\"]/class"
 msgstr "Transporteur de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:487
+#: src-en/data/autoBlueprints.xml.append:483
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_RAIDER\"]/class"
 msgstr "Pillard de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:517
+#: src-en/data/autoBlueprints.xml.append:513
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_GUARD\"]/class"
 msgstr "Garde de la Veille de Fer"
 
-#: src-en/data/autoBlueprints.xml.append:547
+#: src-en/data/autoBlueprints.xml.append:543
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_EXECUTOR\"]/class"
 msgstr "Exécuteur Iron Watch"
 
-#: src-en/data/autoBlueprints.xml.append:576
+#: src-en/data/autoBlueprints.xml.append:572
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_STATION\"]/class"
 msgstr "Station Iron Watch"
 
-#: src-en/data/autoBlueprints.xml.append:602
+#: src-en/data/autoBlueprints.xml.append:598
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_IRON_STATION_DAMAGED\"]/class"
 msgstr "Station Iron Watch"
 
-#: src-en/data/autoBlueprints.xml.append:722
+#: src-en/data/autoBlueprints.xml.append:718
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_SCOUT\"]/class"
 msgstr "Éclaireur de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:747
+#: src-en/data/autoBlueprints.xml.append:743
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_INFILTRATOR\"]/class"
 msgstr "Infiltré de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:773
+#: src-en/data/autoBlueprints.xml.append:769
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_OUTRIDER\"]/class"
 msgstr "Explorateur de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:799
+#: src-en/data/autoBlueprints.xml.append:795
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_BOMBER\"]/class"
 msgstr "Bombardier de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:826
+#: src-en/data/autoBlueprints.xml.append:822
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_CORVETTE\"]/class"
 msgstr "Corvette de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:854
+#: src-en/data/autoBlueprints.xml.append:850
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_FIGHTER\"]/class"
 msgstr "Chasseur de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:883
+#: src-en/data/autoBlueprints.xml.append:879
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_TRANSPORT\"]/class"
 msgstr "Transporteur de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:913
+#: src-en/data/autoBlueprints.xml.append:909
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_RAIDER\"]/class"
 msgstr "Croiseur de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:944
+#: src-en/data/autoBlueprints.xml.append:940
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_GUARD\"]/class"
 msgstr "Garde de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:974
+#: src-en/data/autoBlueprints.xml.append:970
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_DAWN_SYNCHROTRON\"]/class"
 msgstr "Corvette de la Nouvelle Aube"
 
-#: src-en/data/autoBlueprints.xml.append:1003
+#: src-en/data/autoBlueprints.xml.append:999
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_LEGION_ASSAULT_TURRET\"]/class"
 msgstr "Chasseur d'assaut légionnaire"
 
-#: src-en/data/autoBlueprints.xml.append:1030
+#: src-en/data/autoBlueprints.xml.append:1026
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OGT_BOSS_IRON_NORMAL\"]/class"
 msgstr "Croiseur renégat"
 
-#: src-en/data/autoBlueprints.xml.append:1058
+#: src-en/data/autoBlueprints.xml.append:1054
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OGT_BOSS_IRON_CHALLENGE\"]/class"
 msgstr "Croiseur renégat"
 
-#: src-en/data/autoBlueprints.xml.append:1086
+#: src-en/data/autoBlueprints.xml.append:1082
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OGT_BOSS_IRON_EXTREME\"]/class"
 msgstr "Croiseur renégat"
 
-#: src-en/data/autoBlueprints.xml.append:1114
+#: src-en/data/autoBlueprints.xml.append:1110
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OGT_BOSS_IRON_CHAOS\"]/class"
 msgstr "Croiseur renégat"
 
-#: src-en/data/autoBlueprints.xml.append:1223
+#: src-en/data/autoBlueprints.xml.append:1219
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_SCOUT\"]/class"
 msgstr "Éclaireur Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:1248
+#: src-en/data/autoBlueprints.xml.append:1244
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_INFILTRATOR\"]/class"
 msgstr "Infiltré Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:1274
+#: src-en/data/autoBlueprints.xml.append:1270
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_OUTRIDER\"]/class"
 msgstr "Explorateur Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:1300
+#: src-en/data/autoBlueprints.xml.append:1296
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_BOMBER\"]/class"
 msgstr "Bombardier Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:1328
+#: src-en/data/autoBlueprints.xml.append:1324
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_CORVETTE\"]/class"
 msgstr "Corvette Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:1357
+#: src-en/data/autoBlueprints.xml.append:1353
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_FIGHTER\"]/class"
 msgstr "Chasseur Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:1387
+#: src-en/data/autoBlueprints.xml.append:1383
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_TRANSPORT\"]/class"
 msgstr "Transport Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:1417
+#: src-en/data/autoBlueprints.xml.append:1413
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_GUARD\"]/class"
 msgstr "Vaisseau de combat Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:1447
+#: src-en/data/autoBlueprints.xml.append:1443
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_MIDNIGHT_HUNTER\"]/class"
 msgstr "Chasseur Midnight Sun"
 
-#: src-en/data/autoBlueprints.xml.append:3039
+#: src-en/data/autoBlueprints.xml.append:3035
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_SLUG_BATTLECRUISER\"]/class"
 msgstr "Cuirassé de la Kleptocratie"
 
-#: src-en/data/autoBlueprints.xml.append:3063
+#: src-en/data/autoBlueprints.xml.append:3059
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_CLAN_BATTLECRUISER\"]/class"
 msgstr "Cuirassé de la Guilde"
 
-#: src-en/data/autoBlueprints.xml.append:3087
+#: src-en/data/autoBlueprints.xml.append:3083
 msgid ""
 "data/autoBlueprints.xml.append$//shipBlueprint[@name=\"OG_CRYSTAL_BATTLECRUISER\"]/class"
 msgstr "Cuirassé impérial"

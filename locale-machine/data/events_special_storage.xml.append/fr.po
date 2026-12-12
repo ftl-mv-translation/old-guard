@@ -43,8 +43,8 @@ msgstr "Repositionnez votre emplacement de tourelle adaptative avancée."
 
 #: src-en/data/events_special_storage.xml.append:33
 msgid ""
-"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_OG_TURRET\"]/choice[@req=\"UPG_OG_TURRET_ADAPTIVE_SECONDARY_SHOW\"]/text"
-msgstr "Amélioration du contrôle secondaire des tourelles. [Coût : 50~, 5|]"
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_OG_TURRET\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_STORAGE_ANY\"]/text"
+msgstr "Installer des systèmes de tourelles supplémentaires."
 
 #: src-en/data/events_special_storage.xml.append:39
 msgid ""
@@ -276,385 +276,588 @@ msgstr "Modernisation des points d'ancrage secondaires. [Coût : 30~, 5|]"
 
 #: src-en/data/events_special_storage.xml.append:229
 msgid ""
-"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET\"]/choice[@req=\"UPG_OG_TURRET_ADAPTIVE_SECONDARY_BUY\"]/text"
-msgstr "Contrôle secondaire des tourelles. [DÉJÀ INSTALLÉ]"
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_STORAGE_ANY\"]/text"
+msgstr "Installer des systèmes de tourelles supplémentaires."
 
 #: src-en/data/events_special_storage.xml.append:233
 msgid ""
-"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET\"]/choice[@req=\"UPG_OG_TURRET_ADAPTIVE_SECONDARY_SHOW\"]/text"
-msgstr "Contrôle secondaire des tourelles. [Coût : 50~, 5|]"
-
-#: src-en/data/events_special_storage.xml.append:237
-msgid ""
-"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET\"]/choice[15]/text"
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET\"]/choice[14]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:242
+#: src-en/data/events_special_storage.xml.append:238
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ROTATION\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Moteurs overclockés.\n"
 "\t[Effets : Les tourelles tournent 50 % plus vite. Peut être installé 2 fois.]"
 
-#: src-en/data/events_special_storage.xml.append:245
+#: src-en/data/events_special_storage.xml.append:241
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ROTATION\"]/choice[1]/text"
 msgstr "Effectuer l'amélioration. [Coût : 35~, 3|]"
 
-#: src-en/data/events_special_storage.xml.append:247
+#: src-en/data/events_special_storage.xml.append:243
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ROTATION\"]/choice[1]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:253
+#: src-en/data/events_special_storage.xml.append:249
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ROTATION\"]/choice[1]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:259
+#: src-en/data/events_special_storage.xml.append:255
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ROTATION\"]/choice[@req=\"EX_OG_TURRET_ROTATION\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:261
+#: src-en/data/events_special_storage.xml.append:257
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ROTATION\"]/choice[@req=\"EX_OG_TURRET_ROTATION\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:264
+#: src-en/data/events_special_storage.xml.append:260
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ROTATION\"]/choice[@req=\"EX_OG_TURRET_ROTATION\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:270
+#: src-en/data/events_special_storage.xml.append:266
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ROTATION\"]/choice[@req=\"pilot\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:281
+#: src-en/data/events_special_storage.xml.append:277
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_SPEED\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Accélérateurs.\n"
 "\t[Effets : Les projectiles des tourelles se déplacent 50 % plus vite. Peut être installé 2 fois.]"
 
-#: src-en/data/events_special_storage.xml.append:284
+#: src-en/data/events_special_storage.xml.append:280
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_SPEED\"]/choice[1]/text"
 msgstr "Effectuer l'amélioration. [Coût : 30~, 5}]"
 
-#: src-en/data/events_special_storage.xml.append:286
+#: src-en/data/events_special_storage.xml.append:282
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_SPEED\"]/choice[1]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:292
+#: src-en/data/events_special_storage.xml.append:288
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_SPEED\"]/choice[1]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:298
+#: src-en/data/events_special_storage.xml.append:294
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_SPEED\"]/choice[@req=\"EX_OG_TURRET_SPEED\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:300
+#: src-en/data/events_special_storage.xml.append:296
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_SPEED\"]/choice[@req=\"EX_OG_TURRET_SPEED\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:303
+#: src-en/data/events_special_storage.xml.append:299
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_SPEED\"]/choice[@req=\"EX_OG_TURRET_SPEED\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:309
+#: src-en/data/events_special_storage.xml.append:305
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_SPEED\"]/choice[@req=\"pilot\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:320
+#: src-en/data/events_special_storage.xml.append:316
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_MANUAL\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Dextérité manuelle.\n"
 "\t[Effets : Les tourelles gagnent une vitesse de rotation de 180 lorsqu'elles sont ciblées manuellement.]"
 
-#: src-en/data/events_special_storage.xml.append:323
+#: src-en/data/events_special_storage.xml.append:319
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_MANUAL\"]/choice[1]/text"
 msgstr "Effectuer l'amélioration. [Coût : 30~, 5|]"
 
-#: src-en/data/events_special_storage.xml.append:325
+#: src-en/data/events_special_storage.xml.append:321
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_MANUAL\"]/choice[1]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:331
+#: src-en/data/events_special_storage.xml.append:327
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_MANUAL\"]/choice[1]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:337
+#: src-en/data/events_special_storage.xml.append:333
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_MANUAL\"]/choice[@req=\"EX_OG_TURRET_MANUAL\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:339
+#: src-en/data/events_special_storage.xml.append:335
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_MANUAL\"]/choice[@req=\"EX_OG_TURRET_MANUAL\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:342
+#: src-en/data/events_special_storage.xml.append:338
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_MANUAL\"]/choice[@req=\"EX_OG_TURRET_MANUAL\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:348
+#: src-en/data/events_special_storage.xml.append:344
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_MANUAL\"]/choice[@req=\"pilot\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:359
+#: src-en/data/events_special_storage.xml.append:355
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_LARGE\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Modernisation des points d'ancrage.\n"
 "\t[Effets : Agrandit l'emplacement de la tourelle adaptative pour accepter toutes les tailles de tourelles.]"
 
-#: src-en/data/events_special_storage.xml.append:362
+#: src-en/data/events_special_storage.xml.append:358
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_LARGE\"]/choice[1]/text"
 msgstr "Effectuer l'amélioration. [Coût : 30~, 5|]"
 
-#: src-en/data/events_special_storage.xml.append:364
+#: src-en/data/events_special_storage.xml.append:360
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_LARGE\"]/choice[1]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:370
+#: src-en/data/events_special_storage.xml.append:366
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_LARGE\"]/choice[1]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:376
+#: src-en/data/events_special_storage.xml.append:372
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_LARGE\"]/choice[@req=\"EX_OG_TURRET_ADAPTIVE_LARGE\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:378
+#: src-en/data/events_special_storage.xml.append:374
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_LARGE\"]/choice[@req=\"EX_OG_TURRET_ADAPTIVE_LARGE\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:381
+#: src-en/data/events_special_storage.xml.append:377
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_LARGE\"]/choice[@req=\"EX_OG_TURRET_ADAPTIVE_LARGE\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:387
+#: src-en/data/events_special_storage.xml.append:383
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_LARGE\"]/choice[@req=\"pilot\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:398
+#: src-en/data/events_special_storage.xml.append:394
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_2_LARGE\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Modernisation des points d'ancrage secondaires.\n"
 "\t[Effets : Agrandit l'emplacement de la tourelle adaptative secondaire pour accepter toutes les tailles de tourelles.]"
 
-#: src-en/data/events_special_storage.xml.append:401
+#: src-en/data/events_special_storage.xml.append:397
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_2_LARGE\"]/choice[1]/text"
 msgstr "Effectuer l'amélioration. [Coût : 30~, 5|]"
 
-#: src-en/data/events_special_storage.xml.append:403
+#: src-en/data/events_special_storage.xml.append:399
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_2_LARGE\"]/choice[1]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:409
+#: src-en/data/events_special_storage.xml.append:405
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_2_LARGE\"]/choice[1]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:415
+#: src-en/data/events_special_storage.xml.append:411
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_2_LARGE\"]/choice[@req=\"EX_OG_TURRET_ADAPTIVE_2_LARGE\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:417
+#: src-en/data/events_special_storage.xml.append:413
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_2_LARGE\"]/choice[@req=\"EX_OG_TURRET_ADAPTIVE_2_LARGE\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:420
+#: src-en/data/events_special_storage.xml.append:416
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_2_LARGE\"]/choice[@req=\"EX_OG_TURRET_ADAPTIVE_2_LARGE\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:426
+#: src-en/data/events_special_storage.xml.append:422
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_2_LARGE\"]/choice[@req=\"pilot\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:437
+#: src-en/data/events_special_storage.xml.append:433
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_SECONDARY\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Contrôle secondaire des tourelles.\n"
 "\t[Effets : Installe un système de tourelle adaptative secondaire à la place du contrôle des drones, ce nouveau système ne consomme pas d'emplacement de système.]"
 
-#: src-en/data/events_special_storage.xml.append:440
+#: src-en/data/events_special_storage.xml.append:436
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_SECONDARY\"]/choice[1]/text"
 msgstr "Effectuer l'amélioration. [Coût : 50~, 5|]"
 
-#: src-en/data/events_special_storage.xml.append:442
+#: src-en/data/events_special_storage.xml.append:438
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_ADAPTIVE_SECONDARY_BEFORE\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:448
+#: src-en/data/events_special_storage.xml.append:444
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_ADAPTIVE_SECONDARY_BEFORE\"]/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:454
+#: src-en/data/events_special_storage.xml.append:450
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_SECONDARY\"]/choice[@req=\"EX_OG_TURRET_ADAPTIVE_SECONDARY\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:456
+#: src-en/data/events_special_storage.xml.append:452
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_ADAPTIVE_SECONDARY_BEFORE_2\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:459
+#: src-en/data/events_special_storage.xml.append:455
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_ADAPTIVE_SECONDARY_BEFORE_2\"]/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:465
+#: src-en/data/events_special_storage.xml.append:461
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_ADAPTIVE_SECONDARY\"]/choice[@req=\"pilot\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:470
+#: src-en/data/events_special_storage.xml.append:466
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_ADAPTIVE_SECONDARY\"]/text"
 msgstr "Vous installez le système."
 
-#: src-en/data/events_special_storage.xml.append:475
+#: src-en/data/events_special_storage.xml.append:471
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_ADAPTIVE_SECONDARY\"]/choice/text"
 msgstr ""
 
+#: src-en/data/events_special_storage.xml.append:479
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:481
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[1]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:485
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_ADAPTIVE_SECONDARY_BUY\"]/text"
+msgstr "Contrôle secondaire des tourelles. [DÉJÀ INSTALLÉ]"
+
 #: src-en/data/events_special_storage.xml.append:489
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_ADAPTIVE_SECONDARY_SHOW\"]/text"
+msgstr "Contrôle secondaire des tourelles. [Coût : 50~, 5|]"
+
+#: src-en/data/events_special_storage.xml.append:493
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_MINI_1_BUY\"]/text"
+msgstr "Contrôle de micro-tourelle 1. [DÉJÀ INSTALLÉ]"
+
+#: src-en/data/events_special_storage.xml.append:497
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_MINI_1_SHOW\"]/text"
+msgstr "Contrôle de micro-tourelle 1. [Coût : 40~, 3|]"
+
+#: src-en/data/events_special_storage.xml.append:501
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_MINI_2_BUY\"]/text"
+msgstr "Contrôle de micro-tourelle 2. [DÉJÀ INSTALLÉ]"
+
+#: src-en/data/events_special_storage.xml.append:505
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_MINI_2_SHOW\"]/text"
+msgstr "Contrôle de micro-tourelle 2. [Coût : 40~, 3|]"
+
+#: src-en/data/events_special_storage.xml.append:509
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_MINI_3_BUY\"]/text"
+msgstr "Contrôle de micro-tourelle 3. [DÉJÀ INSTALLÉ]"
+
+#: src-en/data/events_special_storage.xml.append:513
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_MINI_3_SHOW\"]/text"
+msgstr "Contrôle de micro-tourelle 3. [Coût : 40~, 3|]"
+
+#: src-en/data/events_special_storage.xml.append:517
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_MINI_4_BUY\"]/text"
+msgstr "Contrôle de micro-tourelle 4. [DÉJÀ INSTALLÉ]"
+
+#: src-en/data/events_special_storage.xml.append:521
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL\"]/choice[@req=\"UPG_OG_TURRET_INSTALL_MINI_4_SHOW\"]/text"
+msgstr "Contrôle de micro-tourelle 4. [Coût : 40~, 3|]"
+
+#: src-en/data/events_special_storage.xml.append:527
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_1\"]/text"
+msgstr ""
+"Vous êtes sur le point d'installer le système de Contrôle de micro-tourelle 1.\n"
+"\t[Effets : Installe un système de micro-tourelle, ce système ne consomme pas d'emplacement de système.]"
+
+#: src-en/data/events_special_storage.xml.append:530
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_1\"]/choice[1]/text"
+msgstr "Effectuer l'amélioration. [Coût : 40~, 3|]"
+
+#: src-en/data/events_special_storage.xml.append:532
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_1_BEFORE\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:538
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_1_BEFORE\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:544
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_1\"]/choice[@req=\"pilot\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:549
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_1\"]/text"
+msgstr "Vous installez le système."
+
+#: src-en/data/events_special_storage.xml.append:553
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_1\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:561
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_2\"]/text"
+msgstr ""
+"Vous êtes sur le point d'installer le système de Contrôle de micro-tourelle 2.\n"
+"\t[Effets : Installe un système de micro-tourelle, ce système ne consomme pas d'emplacement de système.]"
+
+#: src-en/data/events_special_storage.xml.append:564
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_2\"]/choice[1]/text"
+msgstr "Effectuer l'amélioration. [Coût : 40~, 3|]"
+
+#: src-en/data/events_special_storage.xml.append:566
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_2_BEFORE\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:572
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_2_BEFORE\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:578
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_2\"]/choice[@req=\"pilot\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:583
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_2\"]/text"
+msgstr "Vous installez le système."
+
+#: src-en/data/events_special_storage.xml.append:587
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_2\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:595
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_3\"]/text"
+msgstr ""
+"Vous êtes sur le point d'installer le système de Contrôle de micro-tourelle 3.\n"
+"\t[Effets : Installe un système de micro-tourelle, ce système ne consomme pas d'emplacement de système.]"
+
+#: src-en/data/events_special_storage.xml.append:598
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_3\"]/choice[1]/text"
+msgstr "Effectuer l'amélioration. [Coût : 40~, 3|]"
+
+#: src-en/data/events_special_storage.xml.append:600
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_3_BEFORE\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:606
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_3_BEFORE\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:612
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_3\"]/choice[@req=\"pilot\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:617
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_3\"]/text"
+msgstr "Vous installez le système."
+
+#: src-en/data/events_special_storage.xml.append:621
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_3\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:629
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_4\"]/text"
+msgstr ""
+"Vous êtes sur le point d'installer le système de Contrôle de micro-tourelle 4.\n"
+"\t[Effets : Installe un système de micro-tourelle, ce système ne consomme pas d'emplacement de système.]"
+
+#: src-en/data/events_special_storage.xml.append:632
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_4\"]/choice[1]/text"
+msgstr "Effectuer l'amélioration. [Coût : 20~, 3|]"
+
+#: src-en/data/events_special_storage.xml.append:634
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_4_BEFORE\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:640
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_4_BEFORE\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:646
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_TURRET_INSTALL_MINI_4\"]/choice[@req=\"pilot\"]/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:651
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_4\"]/text"
+msgstr "Vous installez le système."
+
+#: src-en/data/events_special_storage.xml.append:655
+msgid ""
+"data/events_special_storage.xml.append$//event[@name=\"INSTALL_OG_TURRET_MINI_4\"]/choice/text"
+msgstr ""
+
+#: src-en/data/events_special_storage.xml.append:668
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:491
+#: src-en/data/events_special_storage.xml.append:670
 msgid ""
-"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER\"]/choice[@req=\"UPG_OG_EQUALISER_BOOSTER\""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER\"]/choice[@req=\"UPG_OG_EQUALISER_PERFORMANCE\""
 " and @lvl=\"1\"]/text"
 msgstr ""
 "Amélioration de performance. [NON DISPONIBLE : Vous avez déjà atteint le "
 "niveau maximal de cette amélioration]"
 
-#: src-en/data/events_special_storage.xml.append:495
+#: src-en/data/events_special_storage.xml.append:674
 msgid ""
-"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER\"]/choice[@req=\"UPG_OG_EQUALISER_BOOSTER\""
+"data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER\"]/choice[@req=\"UPG_OG_EQUALISER_PERFORMANCE\""
 " and @lvl=\"0\"]/text"
 msgstr "Amélioration de performance. [Coût : 35~, 2{]"
 
-#: src-en/data/events_special_storage.xml.append:499
+#: src-en/data/events_special_storage.xml.append:678
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER\"]/choice[@req=\"UPG_BATTERY_GENERATOR\""
 " and @lvl=\"1\"]/text"
 msgstr "Générateur d'urgence. [DÉJÀ INSTALLÉ]"
 
-#: src-en/data/events_special_storage.xml.append:503
+#: src-en/data/events_special_storage.xml.append:682
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER\"]/choice[@req=\"UPG_BATTERY_GENERATOR\""
 " and @lvl=\"0\"]/text"
 msgstr "Générateur d'urgence. [Coût : 55~, 7{]"
 
-#: src-en/data/events_special_storage.xml.append:507
+#: src-en/data/events_special_storage.xml.append:686
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER\"]/choice[5]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:512
+#: src-en/data/events_special_storage.xml.append:691
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_PERFORMANCE\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer une amélioration de performance pour l'égaliseur.\n"
 "\t[Effets : Le temps de recharge de l'Égaliseur de système est réduit de 50 %]"
 
-#: src-en/data/events_special_storage.xml.append:515
+#: src-en/data/events_special_storage.xml.append:694
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_PERFORMANCE\"]/choice[@req=\"og_equaliser\"]/text"
 msgstr "Effectuer l'amélioration. [Coût : 35~, 2{]"
 
-#: src-en/data/events_special_storage.xml.append:517
+#: src-en/data/events_special_storage.xml.append:696
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_PERFORMANCE\"]/choice[@req=\"og_equaliser\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:523
+#: src-en/data/events_special_storage.xml.append:702
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_PERFORMANCE\"]/choice[@req=\"og_equaliser\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:529
+#: src-en/data/events_special_storage.xml.append:708
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_PERFORMANCE\"]/choice[@req=\"EX_OG_EQUALISER_PERFORMANCE\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:531
+#: src-en/data/events_special_storage.xml.append:710
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_PERFORMANCE\"]/choice[@req=\"EX_OG_EQUALISER_PERFORMANCE\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:534
+#: src-en/data/events_special_storage.xml.append:713
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_PERFORMANCE\"]/choice[@req=\"EX_OG_EQUALISER_PERFORMANCE\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:540
+#: src-en/data/events_special_storage.xml.append:719
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_PERFORMANCE\"]/choice[@req=\"pilot\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:550
+#: src-en/data/events_special_storage.xml.append:729
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/text"
 msgstr ""
 "Vous êtes sur le point d'installer l'amélioration Générateur d'urgence.\n"
 "\t[Effets : Permet d'ignorer les coûts d'énergie et de carburant des augmentations de combat.]"
 
-#: src-en/data/events_special_storage.xml.append:553
+#: src-en/data/events_special_storage.xml.append:732
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/choice[@req=\"og_equaliser\""
 " and @lvl=\"2\"]/text"
 msgstr "Effectuer l'amélioration. [Coût : 55~, 7{]"
 
-#: src-en/data/events_special_storage.xml.append:555
+#: src-en/data/events_special_storage.xml.append:734
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/choice[@req=\"og_equaliser\""
 " and @lvl=\"2\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:561
+#: src-en/data/events_special_storage.xml.append:740
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/choice[@req=\"og_equaliser\""
 " and @lvl=\"2\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:567
+#: src-en/data/events_special_storage.xml.append:746
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/choice[@req=\"og_equaliser\""
 " and @lvl=\"1\"]/text"
@@ -662,137 +865,137 @@ msgstr ""
 "Cette amélioration n'est pas disponible. Vous avez besoin de l'Égaliseur de "
 "système de niveau 2."
 
-#: src-en/data/events_special_storage.xml.append:571
+#: src-en/data/events_special_storage.xml.append:750
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/choice[@req=\"EX_BATTERY_GENERATOR\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:573
+#: src-en/data/events_special_storage.xml.append:752
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/choice[@req=\"EX_BATTERY_GENERATOR\"]/event/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:576
+#: src-en/data/events_special_storage.xml.append:755
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/choice[@req=\"EX_BATTERY_GENERATOR\"]/event/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:582
+#: src-en/data/events_special_storage.xml.append:761
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_SYSTEM_OG_EQUALISER_GENERATOR\"]/choice[@req=\"pilot\"]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:595
+#: src-en/data/events_special_storage.xml.append:774
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_HOTKEYS\"]/mod-"
 "append:choice[1]/text"
 msgstr "OG : Sélectionner tourelle 1"
 
-#: src-en/data/events_special_storage.xml.append:597
+#: src-en/data/events_special_storage.xml.append:776
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_HOTKEYS_OG_TURRET_1_START\"]/text"
 msgstr ""
 "Appuyez sur n'importe quelle touche pour définir le raccourci clavier, appuyez sur échap pour réinitialiser.\n"
 "\t\t\tRéglage actuel du raccourci : Sélectionner tourelle 1"
 
-#: src-en/data/events_special_storage.xml.append:602
+#: src-en/data/events_special_storage.xml.append:781
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_HOTKEYS\"]/mod-"
 "append:choice[2]/text"
 msgstr "OG : Sélectionner tourelle 2"
 
-#: src-en/data/events_special_storage.xml.append:604
+#: src-en/data/events_special_storage.xml.append:783
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_HOTKEYS_OG_TURRET_2_START\"]/text"
 msgstr ""
 "Appuyez sur n'importe quelle touche pour définir le raccourci clavier, appuyez sur échap pour réinitialiser.\n"
 "\t\t\tRéglage actuel du raccourci : Sélectionner tourelle 2"
 
-#: src-en/data/events_special_storage.xml.append:609
+#: src-en/data/events_special_storage.xml.append:788
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_HOTKEYS\"]/mod-"
 "append:choice[3]/text"
 msgstr "OG : Sélectionner tourelle 3"
 
-#: src-en/data/events_special_storage.xml.append:611
+#: src-en/data/events_special_storage.xml.append:790
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_HOTKEYS_OG_TURRET_3_START\"]/text"
 msgstr ""
 "Appuyez sur n'importe quelle touche pour définir le raccourci clavier, appuyez sur échap pour réinitialiser.\n"
 "\t\t\tRéglage actuel du raccourci : Sélectionner tourelle 3"
 
-#: src-en/data/events_special_storage.xml.append:616
+#: src-en/data/events_special_storage.xml.append:795
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_HOTKEYS\"]/mod-"
 "append:choice[4]/text"
 msgstr "OG : Sélectionner tourelle 4"
 
-#: src-en/data/events_special_storage.xml.append:618
+#: src-en/data/events_special_storage.xml.append:797
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_HOTKEYS_OG_TURRET_4_START\"]/text"
 msgstr ""
 "Appuyez sur n'importe quelle touche pour définir le raccourci clavier, appuyez sur échap pour réinitialiser.\n"
 "\t\t\tRéglage actuel du raccourci : Sélectionner tourelle 4"
 
-#: src-en/data/events_special_storage.xml.append:623
+#: src-en/data/events_special_storage.xml.append:802
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_HOTKEYS\"]/mod-"
 "append:choice[5]/text"
 msgstr "OG : Sélectionner tourelle 5"
 
-#: src-en/data/events_special_storage.xml.append:625
+#: src-en/data/events_special_storage.xml.append:804
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_HOTKEYS_OG_TURRET_5_START\"]/text"
 msgstr ""
 "Appuyez sur n'importe quelle touche pour définir le raccourci clavier, appuyez sur échap pour réinitialiser.\n"
 "\t\t\tRéglage actuel du raccourci : Sélectionner tourelle 5"
 
-#: src-en/data/events_special_storage.xml.append:630
+#: src-en/data/events_special_storage.xml.append:809
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_HOTKEYS\"]/mod-"
 "append:choice[6]/text"
 msgstr "OG : Sélectionner tourelle 6"
 
-#: src-en/data/events_special_storage.xml.append:632
+#: src-en/data/events_special_storage.xml.append:811
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_HOTKEYS_OG_TURRET_6_START\"]/text"
 msgstr ""
 "Appuyez sur n'importe quelle touche pour définir le raccourci clavier, appuyez sur échap pour réinitialiser.\n"
 "\t\t\tRéglage actuel du raccourci : Sélectionner tourelle 6"
 
-#: src-en/data/events_special_storage.xml.append:637
+#: src-en/data/events_special_storage.xml.append:816
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_HOTKEYS\"]/mod-"
 "append:choice[7]/text"
 msgstr "OG : Sélectionner tourelle 7"
 
-#: src-en/data/events_special_storage.xml.append:639
+#: src-en/data/events_special_storage.xml.append:818
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_HOTKEYS_OG_TURRET_7_START\"]/text"
 msgstr ""
 "Appuyez sur n'importe quelle touche pour définir le raccourci clavier, appuyez sur échap pour réinitialiser.\n"
 "\t\t\tRéglage actuel du raccourci : Sélectionner tourelle 7"
 
-#: src-en/data/events_special_storage.xml.append:644
+#: src-en/data/events_special_storage.xml.append:823
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_HOTKEYS\"]/mod-"
 "append:choice[8]/text"
 msgstr "OG : Sélectionner tourelle 8"
 
-#: src-en/data/events_special_storage.xml.append:646
+#: src-en/data/events_special_storage.xml.append:825
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_HOTKEYS_OG_TURRET_8_START\"]/text"
 msgstr ""
 "Appuyez sur n'importe quelle touche pour définir le raccourci clavier, appuyez sur échap pour réinitialiser.\n"
 "\t\t\tRéglage actuel du raccourci : Sélectionner tourelle 8"
 
-#: src-en/data/events_special_storage.xml.append:653
+#: src-en/data/events_special_storage.xml.append:832
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_TOGGLE\"]/mod-"
 "append:choice[1]/text"
 msgstr "Réactiver le didacticiel de contrôle des tourelles."
 
-#: src-en/data/events_special_storage.xml.append:660
+#: src-en/data/events_special_storage.xml.append:839
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_TOGGLE\"]/mod-"
 "append:choice[2]/text"
@@ -800,7 +1003,7 @@ msgstr ""
 "Activer/Désactiver les astuces de fabrication de tourelle. [Actuellement "
 "Désactivé]"
 
-#: src-en/data/events_special_storage.xml.append:667
+#: src-en/data/events_special_storage.xml.append:846
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"COMBAT_CHECK_TOGGLE\"]/mod-"
 "append:choice[3]/text"
@@ -808,25 +1011,25 @@ msgstr ""
 "Activer/Désactiver les conseils de fabrication de tourelles. [Actuellement "
 "désactivé]"
 
-#: src-en/data/events_special_storage.xml.append:677
+#: src-en/data/events_special_storage.xml.append:856
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_AUG\"]/mod-"
 "append:choice/text"
 msgstr "(Piratage de générateur) Invoquer un vaisseau MV de la Vieille Garde."
 
-#: src-en/data/events_special_storage.xml.append:689
+#: src-en/data/events_special_storage.xml.append:868
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"STORAGE_CHECK_AUG_OG_BOSS_SPAWNER_1\"]/text"
 msgstr ""
 "Vous vérifiez quels vaisseaux peuvent être invoqués actuellement. Invoquer "
 "un boss MV prendra 7{."
 
-#: src-en/data/events_special_storage.xml.append:691
+#: src-en/data/events_special_storage.xml.append:870
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"STORAGE_CHECK_AUG_OG_BOSS_SPAWNER_1\"]/choice[1]/text"
 msgstr "Classe Raider C - Lâche une tourelle chargeur léger"
 
-#: src-en/data/events_special_storage.xml.append:693
+#: src-en/data/events_special_storage.xml.append:872
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"STORAGE_CHECK_AUG_OG_BOSS_SPAWNER_1\"]/choice[1]/event/text"
 msgstr ""
@@ -835,30 +1038,30 @@ msgstr ""
 "clignotante suivie d'une série de coordonnées signifie que cela a "
 "fonctionné."
 
-#: src-en/data/events_special_storage.xml.append:701
+#: src-en/data/events_special_storage.xml.append:880
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"STORAGE_CHECK_AUG_OG_BOSS_SPAWNER_1\"]/choice[2]/text"
 msgstr "Laissez tomber, faites autre chose."
 
-#: src-en/data/events_special_storage.xml.append:708
+#: src-en/data/events_special_storage.xml.append:887
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_REAL\"]/mod-"
 "append:choice/text"
 msgstr "(Caisse de chargement) Ouvrir la caisse de chargement."
 
-#: src-en/data/events_special_storage.xml.append:713
+#: src-en/data/events_special_storage.xml.append:892
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_OG_DAWN_CARGO_CRATE_PREIGN\"]/text"
 msgstr ""
 "Êtes-vous sûr de vouloir faire cela ? Il est peu probable que les personnes "
 "à qui vous le livrez soient contentes de vous après ça."
 
-#: src-en/data/events_special_storage.xml.append:715
+#: src-en/data/events_special_storage.xml.append:894
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_OG_DAWN_CARGO_CRATE_PREIGN\"]/choice[1]/text"
 msgstr "Faites-le !"
 
-#: src-en/data/events_special_storage.xml.append:717
+#: src-en/data/events_special_storage.xml.append:896
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_OG_DAWN_CARGO_CRATE_PREIGN\"]/choice[1]/event/text"
 msgstr ""
@@ -867,12 +1070,12 @@ msgstr ""
 " démonté, que vous arrivez à remettre en état de marche, le reste vous est "
 "inutile."
 
-#: src-en/data/events_special_storage.xml.append:723
+#: src-en/data/events_special_storage.xml.append:902
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_OG_DAWN_CARGO_CRATE_PREIGN\"]/choice[2]/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:729
+#: src-en/data/events_special_storage.xml.append:908
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_SYSTEM_TECH_SCRAMBLER\"]/mod-"
 "append:choice/text"
@@ -880,31 +1083,31 @@ msgstr ""
 "[Effets supplémentaires : Les tourelles ennemies sont brouillées, ce qui les"
 " rend beaucoup moins précises en défense]."
 
-#: src-en/data/events_special_storage.xml.append:735
+#: src-en/data/events_special_storage.xml.append:914
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_DDDIVINEGIMMICK_EATMOTE_SYSTEMPART_OG_TURRET_SINGLE_1\"]/text"
 msgstr ""
 "Ainsi fut-il fait, et pourtant... la puissance de votre vaisseau semble "
 "rayonner encore plus loin..."
 
-#: src-en/data/events_special_storage.xml.append:738
+#: src-en/data/events_special_storage.xml.append:917
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_DDDIVINEGIMMICK_EATMOTE_SYSTEMPART_OG_TURRET_SINGLE_1\"]/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:744
+#: src-en/data/events_special_storage.xml.append:923
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_DDDIVINEGIMMICK_EATMOTE_SYSTEMPART_OG_TURRET_SINGLE_2\"]/text"
 msgstr ""
 "Ainsi fut-il fait, et pourtant... la puissance de votre vaisseau semble "
 "rayonner encore plus loin..."
 
-#: src-en/data/events_special_storage.xml.append:747
+#: src-en/data/events_special_storage.xml.append:926
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_DDDIVINEGIMMICK_EATMOTE_SYSTEMPART_OG_TURRET_SINGLE_2\"]/choice/text"
 msgstr ""
 
-#: src-en/data/events_special_storage.xml.append:754
+#: src-en/data/events_special_storage.xml.append:933
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_JOB_FLEET\"]/mod-"
 "append:choice/text"
@@ -912,7 +1115,7 @@ msgstr ""
 "Utilisez votre tourelle lanceur d'éclats et des missiles supplémentaires. "
 "[-5}, donne 1 de délai, n'impacte pas la réputation]"
 
-#: src-en/data/events_special_storage.xml.append:756
+#: src-en/data/events_special_storage.xml.append:935
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_JOB_FLEET\"]/mod-"
 "append:choice/event/text"

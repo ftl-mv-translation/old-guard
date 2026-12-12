@@ -289,12 +289,12 @@ msgid ""
 "Weber\"]/@name"
 msgstr "Horus Weber"
 
-#: src-en/data/hyperspace.xml.append:1452
+#: src-en/data/hyperspace.xml.append:1465
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"human_og_dawn\"]/powerEffect/buttonText"
 msgstr ""
 
-#: src-en/data/hyperspace.xml.append:1453
+#: src-en/data/hyperspace.xml.append:1466
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"human_og_dawn\"]/powerEffect/tooltip"
 msgstr ""
@@ -309,12 +309,12 @@ msgstr ""
 "\t\t\t\t\t-Réparer, 0.75x\n"
 "\t\t\t\t\t-Se déplacer, 0.25x"
 
-#: src-en/data/hyperspace.xml.append:1555
+#: src-en/data/hyperspace.xml.append:1568
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"og_midnight_main_power\"]/buttonText"
 msgstr "PIRATAGE"
 
-#: src-en/data/hyperspace.xml.append:1556
+#: src-en/data/hyperspace.xml.append:1569
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"og_midnight_main_power\"]/tooltip"
 msgstr ""
@@ -325,23 +325,23 @@ msgstr ""
 "\t\t\t\tLe piratage dure 10 secondes.\n"
 "\t\t\t\tLe temps de recharge du piratage de drone prend 20 secondes."
 
-#: src-en/data/hyperspace.xml.append:1621
+#: src-en/data/hyperspace.xml.append:1634
 msgid ""
 "data/hyperspace.xml.append$//powerEffect[@name=\"OG_SILAS_DRONE\"]/buttonText"
 msgstr "DRONE"
 
-#: src-en/data/hyperspace.xml.append:1622
+#: src-en/data/hyperspace.xml.append:1635
 msgid "data/hyperspace.xml.append$//powerEffect[@name=\"OG_SILAS_DRONE\"]/tooltip"
 msgstr ""
 "[TEMPS DE RECHARGE : 10s  DURÉE : 10s]\n"
 "\t\t\t\tDéploie un drone de défense capable de cibler tous les types de projectiles et drones, détruira les projectiles mais étourdira seulement les drones."
 
-#: src-en/data/hyperspace.xml.append:1680
+#: src-en/data/hyperspace.xml.append:1693
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"unique_og_iron_diplomat\"]/powerEffect/buttonText"
 msgstr "PANIQUE"
 
-#: src-en/data/hyperspace.xml.append:1681
+#: src-en/data/hyperspace.xml.append:1694
 msgid ""
 "data/hyperspace.xml.append$//race[@name=\"unique_og_iron_diplomat\"]/powerEffect/tooltip"
 msgstr ""
@@ -349,227 +349,227 @@ msgstr ""
 "\t\t\t\tDevient contrôlable, capable de combattre, réparer et piloter à des taux normaux.\n"
 "\t\t\t\tS'active en dessous de 25 points de santé."
 
-#: src-en/data/hyperspace.xml.append:1791
+#: src-en/data/hyperspace.xml.append:1804
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[6]/mod-"
 "append:page/section[1]/@text"
 msgstr ""
 
-#: src-en/data/hyperspace.xml.append:1793
+#: src-en/data/hyperspace.xml.append:1806
 msgid "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON\"]/name"
 msgstr ""
 
-#: src-en/data/hyperspace.xml.append:1802
+#: src-en/data/hyperspace.xml.append:1815
 msgid "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_DAWN\"]/name"
 msgstr "Nouvelle Aube"
 
-#: src-en/data/hyperspace.xml.append:1811
+#: src-en/data/hyperspace.xml.append:1824
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON_NEUTRON\"]/name"
 msgstr "Zone d'Exclusion"
 
-#: src-en/data/hyperspace.xml.append:1820
+#: src-en/data/hyperspace.xml.append:1833
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"MUSIC_OG_IRON_NEUTRON_IRRADIATED\"]/name"
 msgstr "Irradié"
 
-#: src-en/data/hyperspace.xml.append:1829
+#: src-en/data/hyperspace.xml.append:1842
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[6]/mod-"
 "append:page/section[2]/@text"
 msgstr ""
 
-#: src-en/data/hyperspace.xml.append:1831
+#: src-en/data/hyperspace.xml.append:1844
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/name"
 msgstr "Transporteur de la Nouvelle Aube"
 
-#: src-en/data/hyperspace.xml.append:1832
+#: src-en/data/hyperspace.xml.append:1845
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/secretDescription"
 msgstr "Obtenez le butin du transport de butin de la Nouvelle Aube."
 
-#: src-en/data/hyperspace.xml.append:1833
+#: src-en/data/hyperspace.xml.append:1846
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/description"
 msgstr ""
 "Obtenez le Laser perforant I du transport de butin de la Nouvelle Aube."
 
-#: src-en/data/hyperspace.xml.append:1835
+#: src-en/data/hyperspace.xml.append:1848
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_DAWN\"]/header"
 msgstr "Butin acquis"
 
-#: src-en/data/hyperspace.xml.append:1839
+#: src-en/data/hyperspace.xml.append:1852
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/name"
 msgstr "Transport Midnight Sun"
 
-#: src-en/data/hyperspace.xml.append:1840
+#: src-en/data/hyperspace.xml.append:1853
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/secretDescription"
 msgstr "Obtenez le butin du transport de butin du Midnight Sun."
 
-#: src-en/data/hyperspace.xml.append:1841
+#: src-en/data/hyperspace.xml.append:1854
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/description"
 msgstr "Obtenez le Laser Triplet 2 du transport de butin du Midnight Sun."
 
-#: src-en/data/hyperspace.xml.append:1843
+#: src-en/data/hyperspace.xml.append:1856
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_TRANS_OG_MIDNIGHT\"]/header"
 msgstr "Butin acquis"
 
-#: src-en/data/hyperspace.xml.append:1847
+#: src-en/data/hyperspace.xml.append:1860
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/name"
 msgstr "Cuirassé de la Kleptocratie"
 
-#: src-en/data/hyperspace.xml.append:1848
+#: src-en/data/hyperspace.xml.append:1861
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/secretDescription"
 msgstr ""
 "Obtenez la tourelle de butin du croiseur de combat de la Kleptocratie."
 
-#: src-en/data/hyperspace.xml.append:1849
+#: src-en/data/hyperspace.xml.append:1862
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/description"
 msgstr ""
 "Obtenez la tourelle Aiguillon d'irradiation du croiseur de combat de la "
 "Kleptocratie."
 
-#: src-en/data/hyperspace.xml.append:1851
+#: src-en/data/hyperspace.xml.append:1864
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_SLUG\"]/header"
 msgstr "Tourelle acquise"
 
-#: src-en/data/hyperspace.xml.append:1855
+#: src-en/data/hyperspace.xml.append:1868
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/name"
 msgstr "Cuirassé de la Guilde"
 
-#: src-en/data/hyperspace.xml.append:1856
+#: src-en/data/hyperspace.xml.append:1869
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/secretDescription"
 msgstr "Obtenez la tourelle de butin du croiseur de combat de la Guilde."
 
-#: src-en/data/hyperspace.xml.append:1857
+#: src-en/data/hyperspace.xml.append:1870
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/description"
 msgstr ""
 "Obtenez la tourelle Laser d'irradiation du croiseur de combat de la Guilde."
 
-#: src-en/data/hyperspace.xml.append:1859
+#: src-en/data/hyperspace.xml.append:1872
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CLAN\"]/header"
 msgstr "Tourelle acquise"
 
-#: src-en/data/hyperspace.xml.append:1863
+#: src-en/data/hyperspace.xml.append:1876
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/name"
 msgstr "Cuirassé impérial"
 
-#: src-en/data/hyperspace.xml.append:1864
+#: src-en/data/hyperspace.xml.append:1877
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/secretDescription"
 msgstr "Obtenez la tourelle de butin du croiseur de combat impérial."
 
-#: src-en/data/hyperspace.xml.append:1865
+#: src-en/data/hyperspace.xml.append:1878
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/description"
 msgstr "Obtenez la tourelle Lanceur d'éclats du croiseur de combat impérial."
 
-#: src-en/data/hyperspace.xml.append:1867
+#: src-en/data/hyperspace.xml.append:1880
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_BATTLECRUISER_CRYSTAL\"]/header"
 msgstr "Tourelle acquise"
 
-#: src-en/data/hyperspace.xml.append:1879
+#: src-en/data/hyperspace.xml.append:1892
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/name"
 msgstr "Support de tourelle"
 
-#: src-en/data/hyperspace.xml.append:1880
+#: src-en/data/hyperspace.xml.append:1893
 msgid ""
 "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/description"
 msgstr ""
 "Battez le Renégat de classe Raider C et obtenez la tourelle Chargeur léger."
 
-#: src-en/data/hyperspace.xml.append:1882
+#: src-en/data/hyperspace.xml.append:1895
 msgid "data/hyperspace.xml.append$//achievement[@name=\"ACH_OG_REN_IRON\"]/header"
 msgstr "Renégat battu"
 
-#: src-en/data/hyperspace.xml.append:1896
+#: src-en/data/hyperspace.xml.append:1909
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[7]/mod:findLike/mod-"
 "append:category/customTitle"
 msgstr ""
 
-#: src-en/data/hyperspace.xml.append:1938
+#: src-en/data/hyperspace.xml.append:1951
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[1]/customTitle"
 msgstr "ARMES DU JOUR [33% DE RÉDUCTION]"
 
-#: src-en/data/hyperspace.xml.append:1958
+#: src-en/data/hyperspace.xml.append:1971
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[2]/customTitle"
 msgstr "DRONES DU JOUR [33% DE RÉDUCTION]"
 
-#: src-en/data/hyperspace.xml.append:1978
+#: src-en/data/hyperspace.xml.append:1991
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[3]/customTitle"
 msgstr "AUGMENTATIONS DU JOUR [33% DE RÉDUCTION]"
 
-#: src-en/data/hyperspace.xml.append:1998
+#: src-en/data/hyperspace.xml.append:2011
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[4]/customTitle"
 msgstr "TOURELLES"
 
-#: src-en/data/hyperspace.xml.append:2031
+#: src-en/data/hyperspace.xml.append:2044
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[8]/customTitle"
 msgstr "MARINS"
 
-#: src-en/data/hyperspace.xml.append:2039
+#: src-en/data/hyperspace.xml.append:2052
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[9]/customTitle"
 msgstr "SYSTÈMES ESSENTIELS"
 
-#: src-en/data/hyperspace.xml.append:2057
+#: src-en/data/hyperspace.xml.append:2070
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[10]/customTitle"
 msgstr "SYSTÈMES AUXILIAIRES"
 
-#: src-en/data/hyperspace.xml.append:2070
+#: src-en/data/hyperspace.xml.append:2083
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[1]/category[11]/customTitle"
 msgstr ""
 
-#: src-en/data/hyperspace.xml.append:2108
+#: src-en/data/hyperspace.xml.append:2121
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[1]/customTitle"
 msgstr "TOURELLES"
 
-#: src-en/data/hyperspace.xml.append:2141
+#: src-en/data/hyperspace.xml.append:2154
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[5]/customTitle"
 msgstr "MARINS"
 
-#: src-en/data/hyperspace.xml.append:2149
+#: src-en/data/hyperspace.xml.append:2162
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[2]/category[6]/customTitle"
 msgstr ""
 
-#: src-en/data/hyperspace.xml.append:2172
+#: src-en/data/hyperspace.xml.append:2185
 msgid ""
 "data/hyperspace.xml.append$/dummyroot/FTL/mod:findLike[8]/mod-"
 "append:customStore[3]/category[1]/customTitle"
